@@ -1,6 +1,6 @@
 {
   "platform": "popmart",
-  "timestamp": "2026-12-01T10:01:31.804294Z",
+  "timestamp": "2026-12-02T07:56:03.561455Z",
   "products": [
     {
       "id": "popmart_us_2064",
@@ -350,7 +350,7 @@
           "title": "WHY SO SERIOUS",
           "price": 36.99,
           "currency": "USD",
-          "available": false,
+          "available": true,
           "sku": ""
         },
         {
@@ -702,7 +702,7 @@
           "title": "CRYBABY",
           "price": 19.99,
           "currency": "USD",
-          "available": false,
+          "available": true,
           "sku": ""
         },
         {
@@ -710,7 +710,7 @@
           "title": "CRYBABY",
           "price": 239.88,
           "currency": "USD",
-          "available": false,
+          "available": true,
           "sku": ""
         }
       ],
@@ -732,7 +732,7 @@
           "title": "SKULLPANDA",
           "price": 19.99,
           "currency": "USD",
-          "available": false,
+          "available": true,
           "sku": ""
         },
         {
@@ -740,7 +740,7 @@
           "title": "SKULLPANDA",
           "price": 239.88,
           "currency": "USD",
-          "available": false,
+          "available": true,
           "sku": ""
         }
       ],
@@ -912,7 +912,7 @@
           "title": "Demon Slayer",
           "price": 20.99,
           "currency": "USD",
-          "available": true,
+          "available": false,
           "sku": ""
         },
         {
@@ -1166,7 +1166,7 @@
           "title": "POP MART",
           "price": 29.99,
           "currency": "USD",
-          "available": true,
+          "available": false,
           "sku": ""
         },
         {
@@ -1534,7 +1534,7 @@
           "title": "POP MART",
           "price": 29.99,
           "currency": "USD",
-          "available": true,
+          "available": false,
           "sku": ""
         },
         {
@@ -1542,7 +1542,7 @@
           "title": "POP MART",
           "price": 179.94,
           "currency": "USD",
-          "available": true,
+          "available": false,
           "sku": ""
         }
       ],
@@ -1778,7 +1778,7 @@
           "title": "POP MART",
           "price": 19.99,
           "currency": "USD",
-          "available": true,
+          "available": false,
           "sku": ""
         },
         {
@@ -1839,7 +1839,7 @@
           "title": "Peach Riot",
           "price": 19.99,
           "currency": "USD",
-          "available": true,
+          "available": false,
           "sku": ""
         },
         {
@@ -1942,7 +1942,7 @@
           "title": "THE MONSTERS",
           "price": 199.99,
           "currency": "USD",
-          "available": false,
+          "available": true,
           "sku": ""
         }
       ],
@@ -2135,7 +2135,7 @@
           "title": "Hirono",
           "price": 19.99,
           "currency": "USD",
-          "available": true,
+          "available": false,
           "sku": ""
         },
         {
@@ -2498,7 +2498,7 @@
           "title": "HIRONO",
           "price": 19.99,
           "currency": "USD",
-          "available": true,
+          "available": false,
           "sku": ""
         },
         {
@@ -2658,6 +2658,28 @@
       "updated_at": null
     },
     {
+      "id": "popmart_us_8769",
+      "platform": "popmart",
+      "title": "Employee Imperfect Mystery Bag | Random Items | Employee Only",
+      "url": "https://www.popmart.com/us/products/8769/Employee-Imperfect-Mystery-Bag-|-Random-Items-|-Employee-Only",
+      "image_url": "https://prod-global-biz.popmart.com/globalAdmin/1794969352170_bf1456e755ce998599e03fcfa8b1317a.jpg",
+      "variants": [
+        {
+          "id": "11742",
+          "title": "Employee Imperfect Mystery Bag | Random Items | Employee Only",
+          "price": 89.0,
+          "currency": "USD",
+          "available": true,
+          "sku": ""
+        }
+      ],
+      "tags": [
+        "new"
+      ],
+      "created_at": null,
+      "updated_at": null
+    },
+    {
       "id": "popmart_us_10050",
       "platform": "popmart",
       "title": "[$0.01 Add-on Deals] Wishes Come True Series Wrapping Paper-SKULLPANDA",
@@ -2715,7 +2737,7 @@
           "title": "POP MART",
           "price": 0.01,
           "currency": "USD",
-          "available": true,
+          "available": false,
           "sku": ""
         }
       ],
@@ -2976,7 +2998,7 @@
           "title": "POP MART",
           "price": 239.92,
           "currency": "USD",
-          "available": true,
+          "available": false,
           "sku": ""
         }
       ],
@@ -2999,7 +3021,7 @@
           "title": "POP MART",
           "price": 29.99,
           "currency": "USD",
-          "available": false,
+          "available": true,
           "sku": ""
         }
       ],
@@ -3053,7 +3075,7 @@
           "title": "POP MART",
           "price": 19.99,
           "currency": "USD",
-          "available": false,
+          "available": true,
           "sku": ""
         }
       ],
@@ -3107,7 +3129,7 @@
           "title": "POP MART",
           "price": 29.99,
           "currency": "USD",
-          "available": false,
+          "available": true,
           "sku": ""
         }
       ],
@@ -3161,7 +3183,7 @@
           "title": "POP MART",
           "price": 59.99,
           "currency": "USD",
-          "available": false,
+          "available": true,
           "sku": ""
         }
       ],
@@ -3246,7 +3268,7 @@
           "title": "POP MART",
           "price": 21.99,
           "currency": "USD",
-          "available": false,
+          "available": true,
           "sku": ""
         }
       ],
@@ -3323,7 +3345,7 @@
           "title": "POP MART",
           "price": 19.99,
           "currency": "USD",
-          "available": false,
+          "available": true,
           "sku": ""
         }
       ],
@@ -3377,7 +3399,7 @@
           "title": "POP MART",
           "price": 15.99,
           "currency": "USD",
-          "available": false,
+          "available": true,
           "sku": ""
         }
       ],
@@ -3400,7 +3422,7 @@
           "title": "POP MART",
           "price": 19.99,
           "currency": "USD",
-          "available": false,
+          "available": true,
           "sku": ""
         }
       ],
@@ -3423,7 +3445,7 @@
           "title": "POP MART",
           "price": 19.99,
           "currency": "USD",
-          "available": false,
+          "available": true,
           "sku": ""
         }
       ],
@@ -3469,7 +3491,7 @@
           "title": "POP MART",
           "price": 19.99,
           "currency": "USD",
-          "available": false,
+          "available": true,
           "sku": ""
         }
       ],
@@ -3515,7 +3537,7 @@
           "title": "POP MART",
           "price": 129.99,
           "currency": "USD",
-          "available": false,
+          "available": true,
           "sku": ""
         }
       ],
@@ -3538,7 +3560,7 @@
           "title": "POP MART",
           "price": 249.9,
           "currency": "USD",
-          "available": false,
+          "available": true,
           "sku": ""
         }
       ],
@@ -3561,7 +3583,7 @@
           "title": "POP MART",
           "price": 189.99,
           "currency": "USD",
-          "available": false,
+          "available": true,
           "sku": ""
         }
       ],
@@ -3584,7 +3606,7 @@
           "title": "POP MART",
           "price": 399.99,
           "currency": "USD",
-          "available": false,
+          "available": true,
           "sku": ""
         }
       ],
@@ -3607,7 +3629,7 @@
           "title": "POP MART",
           "price": 189.99,
           "currency": "USD",
-          "available": false,
+          "available": true,
           "sku": ""
         }
       ],
@@ -3630,7 +3652,7 @@
           "title": "POP MART",
           "price": 29.99,
           "currency": "USD",
-          "available": false,
+          "available": true,
           "sku": ""
         }
       ],
@@ -3780,52 +3802,6 @@
       "updated_at": null
     },
     {
-      "id": "popmart_us_9868",
-      "platform": "popmart",
-      "title": "$999+ GWP - Mystery MEGA 400% Grand Prize",
-      "url": "https://www.popmart.com/us/products/9868/$999+-GWP---Mystery-MEGA-400%-Grand-Prize",
-      "image_url": "https://prod-global-biz.popmart.com/globalAdmin/1794901728028_f946e37027cf5d4ed34a408761e307ff.jpg",
-      "variants": [
-        {
-          "id": "13215",
-          "title": "POP MART",
-          "price": 0.0,
-          "currency": "USD",
-          "available": true,
-          "sku": ""
-        }
-      ],
-      "tags": [
-        "new",
-        "pop_mart"
-      ],
-      "created_at": null,
-      "updated_at": null
-    },
-    {
-      "id": "popmart_us_9869",
-      "platform": "popmart",
-      "title": "$999+ GWP - Mystery MEGA 400% Grand Prize",
-      "url": "https://www.popmart.com/us/products/9869/$999+-GWP---Mystery-MEGA-400%-Grand-Prize",
-      "image_url": "https://prod-global-biz.popmart.com/globalAdmin/1794901728028_f946e37027cf5d4ed34a408761e307ff.jpg",
-      "variants": [
-        {
-          "id": "13216",
-          "title": "POP MART",
-          "price": 0.0,
-          "currency": "USD",
-          "available": true,
-          "sku": ""
-        }
-      ],
-      "tags": [
-        "new",
-        "pop_mart"
-      ],
-      "created_at": null,
-      "updated_at": null
-    },
-    {
       "id": "popmart_us_9724",
       "platform": "popmart",
       "title": "HIRONO LIVING WILD-SHELTER PANTS",
@@ -3946,7 +3922,7 @@
           "title": "POP MART",
           "price": 99.99,
           "currency": "USD",
-          "available": false,
+          "available": true,
           "sku": ""
         }
       ],
@@ -5299,7 +5275,7 @@
           "title": "POP MART",
           "price": 29.99,
           "currency": "USD",
-          "available": false,
+          "available": true,
           "sku": ""
         }
       ],
@@ -5322,7 +5298,7 @@
           "title": "POP MART",
           "price": 26.99,
           "currency": "USD",
-          "available": false,
+          "available": true,
           "sku": ""
         }
       ],
@@ -5407,7 +5383,7 @@
           "title": "POP MART",
           "price": 19.99,
           "currency": "USD",
-          "available": false,
+          "available": true,
           "sku": ""
         }
       ],
@@ -5542,98 +5518,6 @@
       "updated_at": null
     },
     {
-      "id": "popmart_us_9938",
-      "platform": "popmart",
-      "title": "$199+ GWP - Moon Gelato Series cutlery set",
-      "url": "https://www.popmart.com/us/products/9938/$199+-GWP---Moon-Gelato-Series-cutlery-set",
-      "image_url": "https://prod-global-biz.popmart.com/globalAdmin/1795414145129_ddcf13ade7f36b2a7894d7e22d5c0eac.jpg",
-      "variants": [
-        {
-          "id": "13307",
-          "title": "POP MART",
-          "price": 0.0,
-          "currency": "USD",
-          "available": false,
-          "sku": ""
-        }
-      ],
-      "tags": [
-        "new",
-        "pop_mart"
-      ],
-      "created_at": null,
-      "updated_at": null
-    },
-    {
-      "id": "popmart_us_9939",
-      "platform": "popmart",
-      "title": "$199+ GWP - Moon Gelato Series cutlery set",
-      "url": "https://www.popmart.com/us/products/9939/$199+-GWP---Moon-Gelato-Series-cutlery-set",
-      "image_url": "https://prod-global-biz.popmart.com/globalAdmin/1795414145129_ddcf13ade7f36b2a7894d7e22d5c0eac.jpg",
-      "variants": [
-        {
-          "id": "13308",
-          "title": "POP MART",
-          "price": 0.0,
-          "currency": "USD",
-          "available": true,
-          "sku": ""
-        }
-      ],
-      "tags": [
-        "new",
-        "pop_mart"
-      ],
-      "created_at": null,
-      "updated_at": null
-    },
-    {
-      "id": "popmart_us_9936",
-      "platform": "popmart",
-      "title": "$99+ GWP - Toy storage bag",
-      "url": "https://www.popmart.com/us/products/9936/$99+-GWP---Toy-storage-bag",
-      "image_url": "https://prod-global-biz.popmart.com/globalAdmin/1795406232600_fcd13363cc187edee97d3682d4ee8459.jpg",
-      "variants": [
-        {
-          "id": "13305",
-          "title": "POP MART",
-          "price": 0.0,
-          "currency": "USD",
-          "available": false,
-          "sku": ""
-        }
-      ],
-      "tags": [
-        "new",
-        "pop_mart"
-      ],
-      "created_at": null,
-      "updated_at": null
-    },
-    {
-      "id": "popmart_us_9937",
-      "platform": "popmart",
-      "title": "$99+ GWP - Toy storage bag",
-      "url": "https://www.popmart.com/us/products/9937/$99+-GWP---Toy-storage-bag",
-      "image_url": "https://prod-global-biz.popmart.com/globalAdmin/1795406232600_fcd13363cc187edee97d3682d4ee8459.jpg",
-      "variants": [
-        {
-          "id": "13306",
-          "title": "POP MART",
-          "price": 0.0,
-          "currency": "USD",
-          "available": true,
-          "sku": ""
-        }
-      ],
-      "tags": [
-        "new",
-        "pop_mart"
-      ],
-      "created_at": null,
-      "updated_at": null
-    },
-    {
       "id": "popmart_us_9790",
       "platform": "popmart",
       "title": "Holiday Season Lucky Box - 39.99",
@@ -5668,7 +5552,7 @@
           "title": "POP MART",
           "price": 29.99,
           "currency": "USD",
-          "available": false,
+          "available": true,
           "sku": ""
         }
       ],
@@ -5745,7 +5629,7 @@
           "title": "POP MART",
           "price": 19.99,
           "currency": "USD",
-          "available": false,
+          "available": true,
           "sku": ""
         }
       ],
@@ -5799,7 +5683,7 @@
           "title": "POP MART",
           "price": 21.99,
           "currency": "USD",
-          "available": false,
+          "available": true,
           "sku": ""
         }
       ],
@@ -5924,7 +5808,7 @@
           "title": "POP MART",
           "price": 19.99,
           "currency": "USD",
-          "available": false,
+          "available": true,
           "sku": ""
         }
       ],
@@ -6032,7 +5916,7 @@
           "title": "POP MART",
           "price": 19.99,
           "currency": "USD",
-          "available": false,
+          "available": true,
           "sku": ""
         }
       ],
@@ -6132,7 +6016,7 @@
           "title": "POP MART",
           "price": 19.99,
           "currency": "USD",
-          "available": false,
+          "available": true,
           "sku": ""
         }
       ],
@@ -6178,7 +6062,7 @@
           "title": "POP MART",
           "price": 17.99,
           "currency": "USD",
-          "available": false,
+          "available": true,
           "sku": ""
         }
       ],
@@ -6224,7 +6108,7 @@
           "title": "POP MART",
           "price": 19.99,
           "currency": "USD",
-          "available": false,
+          "available": true,
           "sku": ""
         }
       ],
@@ -6247,7 +6131,7 @@
           "title": "POP MART",
           "price": 29.99,
           "currency": "USD",
-          "available": false,
+          "available": true,
           "sku": ""
         }
       ],
@@ -6270,7 +6154,7 @@
           "title": "POP MART",
           "price": 21.99,
           "currency": "USD",
-          "available": false,
+          "available": true,
           "sku": ""
         }
       ],
@@ -6293,7 +6177,7 @@
           "title": "POP MART",
           "price": 29.99,
           "currency": "USD",
-          "available": false,
+          "available": true,
           "sku": ""
         }
       ],
@@ -6347,7 +6231,7 @@
           "title": "POP MART",
           "price": 19.99,
           "currency": "USD",
-          "available": false,
+          "available": true,
           "sku": ""
         }
       ],
@@ -6455,7 +6339,7 @@
           "title": "POP MART",
           "price": 24.99,
           "currency": "USD",
-          "available": false,
+          "available": true,
           "sku": ""
         }
       ],
@@ -6609,7 +6493,7 @@
           "title": "POP MART",
           "price": 29.99,
           "currency": "USD",
-          "available": false,
+          "available": true,
           "sku": ""
         }
       ],
@@ -6663,7 +6547,7 @@
           "title": "POP MART",
           "price": 19.99,
           "currency": "USD",
-          "available": false,
+          "available": true,
           "sku": ""
         }
       ],
@@ -6717,7 +6601,7 @@
           "title": "POP MART",
           "price": 19.99,
           "currency": "USD",
-          "available": false,
+          "available": true,
           "sku": ""
         }
       ],
@@ -6794,7 +6678,7 @@
           "title": "POP MART",
           "price": 27.99,
           "currency": "USD",
-          "available": false,
+          "available": true,
           "sku": ""
         }
       ],
@@ -6871,7 +6755,7 @@
           "title": "POP MART",
           "price": 15.99,
           "currency": "USD",
-          "available": false,
+          "available": true,
           "sku": ""
         }
       ],
@@ -7656,7 +7540,7 @@
           "title": "POP MART",
           "price": 29.99,
           "currency": "USD",
-          "available": true,
+          "available": false,
           "sku": ""
         }
       ],
@@ -7856,7 +7740,7 @@
           "title": "POP MART",
           "price": 19.99,
           "currency": "USD",
-          "available": true,
+          "available": false,
           "sku": ""
         }
       ],
