@@ -1,6 +1,6 @@
 {
   "platform": "popmart",
-  "timestamp": "2026-12-03T09:38:14.428439Z",
+  "timestamp": "2026-12-04T07:00:53.993915Z",
   "products": [
     {
       "id": "popmart_us_2064",
@@ -74,7 +74,7 @@
           "title": "Teletubbies ",
           "price": 19.99,
           "currency": "USD",
-          "available": false,
+          "available": true,
           "sku": ""
         }
       ],
@@ -96,7 +96,7 @@
           "title": "Disney",
           "price": 27.99,
           "currency": "USD",
-          "available": false,
+          "available": true,
           "sku": ""
         }
       ],
@@ -1778,7 +1778,7 @@
           "title": "POP MART",
           "price": 19.99,
           "currency": "USD",
-          "available": false,
+          "available": true,
           "sku": ""
         },
         {
@@ -2658,6 +2658,376 @@
       "updated_at": null
     },
     {
+      "id": "popmart_us_9930",
+      "platform": "popmart",
+      "title": "Hirono Between Places Series Plush Doll Pendant",
+      "url": "https://www.popmart.com/us/products/9930/Hirono-Between-Places-Series-Plush-Doll-Pendant",
+      "image_url": "https://prod-global-biz.popmart.com/globalAdmin/1796033713605_43dfb2b5b5fc8dc4e92e9432e38fc1a8.jpg",
+      "variants": [
+        {
+          "id": "13293",
+          "title": "POP MART",
+          "price": 26.99,
+          "currency": "USD",
+          "available": true,
+          "sku": ""
+        },
+        {
+          "id": "13294",
+          "title": "POP MART",
+          "price": 161.94,
+          "currency": "USD",
+          "available": true,
+          "sku": ""
+        }
+      ],
+      "tags": [
+        "new",
+        "pop_mart"
+      ],
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": "popmart_us_9980",
+      "platform": "popmart",
+      "title": "Hirono Between Places Series Plush Doll Pendant",
+      "url": "https://www.popmart.com/us/products/9980/Hirono-Between-Places-Series-Plush-Doll-Pendant",
+      "image_url": "https://prod-global-biz.popmart.com/globalAdmin/1796033713605_43dfb2b5b5fc8dc4e92e9432e38fc1a8.jpg",
+      "variants": [
+        {
+          "id": "13349",
+          "title": "POP MART",
+          "price": 26.99,
+          "currency": "USD",
+          "available": true,
+          "sku": ""
+        }
+      ],
+      "tags": [
+        "new",
+        "pop_mart"
+      ],
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": "popmart_us_9934",
+      "platform": "popmart",
+      "title": "PetiTEEN From SEVENTEEN Going to Hug Series Vinyl Plush Doll Pendant-PERFORMANCE TEAM",
+      "url": "https://www.popmart.com/us/products/9934/PetiTEEN-From-SEVENTEEN-Going-to-Hug-Series-Vinyl-Plush-Doll-Pendant-PERFORMANCE-TEAM",
+      "image_url": "https://prod-global-biz.popmart.com/globalAdmin/1795775070190_8f14e45fceea167a5a36dedd4bea2543.jpg",
+      "variants": [
+        {
+          "id": "13301",
+          "title": "POP MART",
+          "price": 29.99,
+          "currency": "USD",
+          "available": true,
+          "sku": ""
+        },
+        {
+          "id": "13302",
+          "title": "POP MART",
+          "price": 119.96,
+          "currency": "USD",
+          "available": true,
+          "sku": ""
+        }
+      ],
+      "tags": [
+        "new",
+        "pop_mart"
+      ],
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": "popmart_us_9984",
+      "platform": "popmart",
+      "title": "PetiTEEN From SEVENTEEN Going to Hug Series Vinyl Plush Doll Pendant-PERFORMANCE TEAM",
+      "url": "https://www.popmart.com/us/products/9984/PetiTEEN-From-SEVENTEEN-Going-to-Hug-Series-Vinyl-Plush-Doll-Pendant-PERFORMANCE-TEAM",
+      "image_url": "https://prod-global-biz.popmart.com/globalAdmin/1795775070190_8f14e45fceea167a5a36dedd4bea2543.jpg",
+      "variants": [
+        {
+          "id": "13353",
+          "title": "POP MART",
+          "price": 29.99,
+          "currency": "USD",
+          "available": true,
+          "sku": ""
+        }
+      ],
+      "tags": [
+        "new",
+        "pop_mart"
+      ],
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": "popmart_us_9933",
+      "platform": "popmart",
+      "title": "PetiTEEN From SEVENTEEN Going to Hug Series Vinyl Plush Doll Pendant‑HIPHOP TEAM",
+      "url": "https://www.popmart.com/us/products/9933/PetiTEEN-From-SEVENTEEN-Going-to-Hug-Series-Vinyl-Plush-Doll-Pendant‑HIPHOP-TEAM",
+      "image_url": "https://prod-global-biz.popmart.com/globalAdmin/1795773292916_5ebe2294ecd0e0f08eab7690d2a6ee69.jpg",
+      "variants": [
+        {
+          "id": "13299",
+          "title": "POP MART",
+          "price": 29.99,
+          "currency": "USD",
+          "available": true,
+          "sku": ""
+        },
+        {
+          "id": "13300",
+          "title": "POP MART",
+          "price": 119.96,
+          "currency": "USD",
+          "available": true,
+          "sku": ""
+        }
+      ],
+      "tags": [
+        "new",
+        "pop_mart"
+      ],
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": "popmart_us_9983",
+      "platform": "popmart",
+      "title": "PetiTEEN From SEVENTEEN Going to Hug Series Vinyl Plush Doll Pendant‑HIPHOP TEAM",
+      "url": "https://www.popmart.com/us/products/9983/PetiTEEN-From-SEVENTEEN-Going-to-Hug-Series-Vinyl-Plush-Doll-Pendant‑HIPHOP-TEAM",
+      "image_url": "https://prod-global-biz.popmart.com/globalAdmin/1795773292916_5ebe2294ecd0e0f08eab7690d2a6ee69.jpg",
+      "variants": [
+        {
+          "id": "13352",
+          "title": "POP MART",
+          "price": 29.99,
+          "currency": "USD",
+          "available": true,
+          "sku": ""
+        }
+      ],
+      "tags": [
+        "new",
+        "pop_mart"
+      ],
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": "popmart_us_9935",
+      "platform": "popmart",
+      "title": "PetiTEEN From SEVENTEEN Going to Hug Series Vinyl Plush Doll Pendant-VOCAL TEAM",
+      "url": "https://www.popmart.com/us/products/9935/PetiTEEN-From-SEVENTEEN-Going-to-Hug-Series-Vinyl-Plush-Doll-Pendant-VOCAL-TEAM",
+      "image_url": "https://prod-global-biz.popmart.com/globalAdmin/1795775479452_c9f0f895fb98ab9159f51fd0297e236d.jpg",
+      "variants": [
+        {
+          "id": "13303",
+          "title": "POP MART",
+          "price": 29.99,
+          "currency": "USD",
+          "available": true,
+          "sku": ""
+        },
+        {
+          "id": "13304",
+          "title": "POP MART",
+          "price": 149.95,
+          "currency": "USD",
+          "available": true,
+          "sku": ""
+        }
+      ],
+      "tags": [
+        "new",
+        "pop_mart"
+      ],
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": "popmart_us_9985",
+      "platform": "popmart",
+      "title": "PetiTEEN From SEVENTEEN Going to Hug Series Vinyl Plush Doll Pendant-VOCAL TEAM",
+      "url": "https://www.popmart.com/us/products/9985/PetiTEEN-From-SEVENTEEN-Going-to-Hug-Series-Vinyl-Plush-Doll-Pendant-VOCAL-TEAM",
+      "image_url": "https://prod-global-biz.popmart.com/globalAdmin/1795775479452_c9f0f895fb98ab9159f51fd0297e236d.jpg",
+      "variants": [
+        {
+          "id": "13354",
+          "title": "POP MART",
+          "price": 29.99,
+          "currency": "USD",
+          "available": true,
+          "sku": ""
+        }
+      ],
+      "tags": [
+        "new",
+        "pop_mart"
+      ],
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": "popmart_us_9931",
+      "platform": "popmart",
+      "title": "Hirono Between Places Series - Mini Bag Blind Box",
+      "url": "https://www.popmart.com/us/products/9931/Hirono-Between-Places-Series---Mini-Bag-Blind-Box",
+      "image_url": "https://prod-global-biz.popmart.com/globalAdmin/1795767379049_afed5b05f3cedd2c670b2fc9444f3563.jpg",
+      "variants": [
+        {
+          "id": "13295",
+          "title": "POP MART",
+          "price": 21.99,
+          "currency": "USD",
+          "available": true,
+          "sku": ""
+        },
+        {
+          "id": "13296",
+          "title": "POP MART",
+          "price": 131.94,
+          "currency": "USD",
+          "available": true,
+          "sku": ""
+        }
+      ],
+      "tags": [
+        "new",
+        "pop_mart"
+      ],
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": "popmart_us_9981",
+      "platform": "popmart",
+      "title": "Hirono Between Places Series - Mini Bag Blind Box",
+      "url": "https://www.popmart.com/us/products/9981/Hirono-Between-Places-Series---Mini-Bag-Blind-Box",
+      "image_url": "https://prod-global-biz.popmart.com/globalAdmin/1795767379049_afed5b05f3cedd2c670b2fc9444f3563.jpg",
+      "variants": [
+        {
+          "id": "13350",
+          "title": "POP MART",
+          "price": 21.99,
+          "currency": "USD",
+          "available": true,
+          "sku": ""
+        }
+      ],
+      "tags": [
+        "new",
+        "pop_mart"
+      ],
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": "popmart_us_9932",
+      "platform": "popmart",
+      "title": "Hirono Between Places Series – Scented Sachet Blind Box",
+      "url": "https://www.popmart.com/us/products/9932/Hirono-Between-Places-Series-–-Scented-Sachet-Blind-Box",
+      "image_url": "https://prod-global-biz.popmart.com/globalAdmin/1795767547013_ab2881d5a2364da743ff3e97d6ca99cc.jpg",
+      "variants": [
+        {
+          "id": "13297",
+          "title": "POP MART",
+          "price": 19.99,
+          "currency": "USD",
+          "available": true,
+          "sku": ""
+        },
+        {
+          "id": "13298",
+          "title": "POP MART",
+          "price": 119.94,
+          "currency": "USD",
+          "available": true,
+          "sku": ""
+        }
+      ],
+      "tags": [
+        "new",
+        "pop_mart"
+      ],
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": "popmart_us_9982",
+      "platform": "popmart",
+      "title": "Hirono Between Places Series – Scented Sachet Blind Box",
+      "url": "https://www.popmart.com/us/products/9982/Hirono-Between-Places-Series-–-Scented-Sachet-Blind-Box",
+      "image_url": "https://prod-global-biz.popmart.com/globalAdmin/1795767547013_ab2881d5a2364da743ff3e97d6ca99cc.jpg",
+      "variants": [
+        {
+          "id": "13351",
+          "title": "POP MART",
+          "price": 19.99,
+          "currency": "USD",
+          "available": true,
+          "sku": ""
+        }
+      ],
+      "tags": [
+        "new",
+        "pop_mart"
+      ],
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": "popmart_us_9941",
+      "platform": "popmart",
+      "title": "GO AROUND WITH POP MART SERIES - US-Exclusive Storage Bag",
+      "url": "https://www.popmart.com/us/products/9941/GO-AROUND-WITH-POP-MART-SERIES---US-Exclusive-Storage-Bag",
+      "image_url": "https://prod-global-biz.popmart.com/globalAdmin/1795765440291_db55fd92a8ea09a06f79121b4087153d.jpg",
+      "variants": [
+        {
+          "id": "13310",
+          "title": "POP MART",
+          "price": 29.99,
+          "currency": "USD",
+          "available": true,
+          "sku": ""
+        }
+      ],
+      "tags": [
+        "new",
+        "pop_mart"
+      ],
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": "popmart_us_9940",
+      "platform": "popmart",
+      "title": "GO AROUND WITH POP MART SERIES - US-Exclusive Pendant",
+      "url": "https://www.popmart.com/us/products/9940/GO-AROUND-WITH-POP-MART-SERIES---US-Exclusive-Pendant",
+      "image_url": "https://prod-global-biz.popmart.com/globalAdmin/1795765279964_a8552af3e8737ba49bc5667a8a4ffd7c.jpg",
+      "variants": [
+        {
+          "id": "13309",
+          "title": "POP MART",
+          "price": 19.99,
+          "currency": "USD",
+          "available": true,
+          "sku": ""
+        }
+      ],
+      "tags": [
+        "new",
+        "pop_mart"
+      ],
+      "created_at": null,
+      "updated_at": null
+    },
+    {
       "id": "popmart_us_10050",
       "platform": "popmart",
       "title": "[$0.01 Add-on Deals] Wishes Come True Series Wrapping Paper-SKULLPANDA",
@@ -2999,7 +3369,7 @@
           "title": "POP MART",
           "price": 29.99,
           "currency": "USD",
-          "available": false,
+          "available": true,
           "sku": ""
         }
       ],
@@ -3053,7 +3423,7 @@
           "title": "POP MART",
           "price": 19.99,
           "currency": "USD",
-          "available": false,
+          "available": true,
           "sku": ""
         }
       ],
@@ -3323,7 +3693,7 @@
           "title": "POP MART",
           "price": 19.99,
           "currency": "USD",
-          "available": false,
+          "available": true,
           "sku": ""
         }
       ],
@@ -3400,7 +3770,7 @@
           "title": "POP MART",
           "price": 19.99,
           "currency": "USD",
-          "available": false,
+          "available": true,
           "sku": ""
         }
       ],
@@ -3538,7 +3908,7 @@
           "title": "POP MART",
           "price": 249.9,
           "currency": "USD",
-          "available": true,
+          "available": false,
           "sku": ""
         }
       ],
@@ -5607,7 +5977,7 @@
           "title": "POP MART",
           "price": 19.99,
           "currency": "USD",
-          "available": false,
+          "available": true,
           "sku": ""
         }
       ],
@@ -5786,7 +6156,7 @@
           "title": "POP MART",
           "price": 19.99,
           "currency": "USD",
-          "available": false,
+          "available": true,
           "sku": ""
         }
       ],
@@ -5894,7 +6264,7 @@
           "title": "POP MART",
           "price": 19.99,
           "currency": "USD",
-          "available": false,
+          "available": true,
           "sku": ""
         }
       ],
@@ -6040,7 +6410,7 @@
           "title": "POP MART",
           "price": 17.99,
           "currency": "USD",
-          "available": false,
+          "available": true,
           "sku": ""
         }
       ],
@@ -6063,7 +6433,7 @@
           "title": "POP MART",
           "price": 27.99,
           "currency": "USD",
-          "available": true,
+          "available": false,
           "sku": ""
         }
       ],
@@ -6155,7 +6525,7 @@
           "title": "POP MART",
           "price": 29.99,
           "currency": "USD",
-          "available": false,
+          "available": true,
           "sku": ""
         }
       ],
@@ -6232,7 +6602,7 @@
           "title": "POP MART",
           "price": 21.99,
           "currency": "USD",
-          "available": true,
+          "available": false,
           "sku": ""
         },
         {
@@ -6240,7 +6610,7 @@
           "title": "POP MART",
           "price": 175.92,
           "currency": "USD",
-          "available": true,
+          "available": false,
           "sku": ""
         }
       ],
@@ -6417,7 +6787,7 @@
           "title": "POP MART",
           "price": 19.99,
           "currency": "USD",
-          "available": false,
+          "available": true,
           "sku": ""
         }
       ],
@@ -6440,7 +6810,7 @@
           "title": "POP MART",
           "price": 29.99,
           "currency": "USD",
-          "available": true,
+          "available": false,
           "sku": ""
         },
         {
@@ -6579,7 +6949,7 @@
           "title": "POP MART",
           "price": 19.99,
           "currency": "USD",
-          "available": false,
+          "available": true,
           "sku": ""
         }
       ],
@@ -6933,7 +7303,7 @@
           "title": "POP MART",
           "price": 19.99,
           "currency": "USD",
-          "available": false,
+          "available": true,
           "sku": ""
         }
       ],
@@ -7171,7 +7541,7 @@
           "title": "POP MART",
           "price": 26.99,
           "currency": "USD",
-          "available": false,
+          "available": true,
           "sku": ""
         }
       ],
@@ -7225,7 +7595,7 @@
           "title": "POP MART",
           "price": 12.99,
           "currency": "USD",
-          "available": false,
+          "available": true,
           "sku": ""
         }
       ],
@@ -7310,7 +7680,7 @@
           "title": "POP MART",
           "price": 17.99,
           "currency": "USD",
-          "available": false,
+          "available": true,
           "sku": ""
         }
       ],
@@ -7364,7 +7734,7 @@
           "title": "POP MART",
           "price": 21.99,
           "currency": "USD",
-          "available": false,
+          "available": true,
           "sku": ""
         }
       ],
@@ -7418,7 +7788,7 @@
           "title": "POP MART",
           "price": 19.99,
           "currency": "USD",
-          "available": false,
+          "available": true,
           "sku": ""
         }
       ],
@@ -7603,7 +7973,7 @@
           "title": "POP MART",
           "price": 19.99,
           "currency": "USD",
-          "available": false,
+          "available": true,
           "sku": ""
         }
       ],
@@ -7718,7 +8088,7 @@
           "title": "POP MART",
           "price": 19.99,
           "currency": "USD",
-          "available": false,
+          "available": true,
           "sku": ""
         }
       ],
