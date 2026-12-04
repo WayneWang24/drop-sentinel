@@ -1,6 +1,6 @@
 {
   "platform": "popmart",
-  "timestamp": "2026-12-04T07:00:53.993915Z",
+  "timestamp": "2026-12-04T15:53:11.233530Z",
   "products": [
     {
       "id": "popmart_us_2064",
@@ -1374,7 +1374,7 @@
       "platform": "popmart",
       "title": "Hirono After Dark Series Plush Doll Pendant",
       "url": "https://www.popmart.com/us/products/8754/Hirono-After-Dark-Series-Plush-Doll-Pendant",
-      "image_url": "https://prod-global-biz.popmart.com/globalAdmin/1789109778420_b0a362d579b1a79868982ba83ed54903.jpg",
+      "image_url": "https://prod-global-biz.popmart.com/globalAdmin/1796382200168_feae5ae91e7a315dd9bfc9520d6c197a.jpg",
       "variants": [
         {
           "id": "11721",
@@ -1527,7 +1527,7 @@
       "platform": "popmart",
       "title": "Peach Riot × KPop Demon Hunters Series Plush Doll Pendant",
       "url": "https://www.popmart.com/us/products/9414/Peach-Riot-×-KPop-Demon-Hunters-Series-Plush-Doll-Pendant",
-      "image_url": "https://prod-global-biz.popmart.com/globalAdmin/1792750931911_45c48cce2e2d7fbdea1afc51c7c6ad26.jpg",
+      "image_url": "https://prod-global-biz.popmart.com/globalAdmin/1796372653534_90c0ee536a4291e17711cf07de99bd46.jpg",
       "variants": [
         {
           "id": "12516",
@@ -1778,7 +1778,7 @@
           "title": "POP MART",
           "price": 19.99,
           "currency": "USD",
-          "available": true,
+          "available": false,
           "sku": ""
         },
         {
@@ -6472,7 +6472,7 @@
       "platform": "popmart",
       "title": "Peach Riot × KPop Demon Hunters Series Plush Doll Pendant",
       "url": "https://www.popmart.com/us/products/9436/Peach-Riot-×-KPop-Demon-Hunters-Series-Plush-Doll-Pendant",
-      "image_url": "https://prod-global-biz.popmart.com/globalAdmin/1792750931911_45c48cce2e2d7fbdea1afc51c7c6ad26.jpg",
+      "image_url": "https://prod-global-biz.popmart.com/globalAdmin/1796372653534_90c0ee536a4291e17711cf07de99bd46.jpg",
       "variants": [
         {
           "id": "12546",
@@ -6911,7 +6911,7 @@
       "platform": "popmart",
       "title": "Peach Riot Sugar Mode Series - Short Lanyard Charm",
       "url": "https://www.popmart.com/us/products/9409/Peach-Riot-Sugar-Mode-Series---Short-Lanyard-Charm",
-      "image_url": "https://prod-global-biz.popmart.com/globalAdmin/1792744113169_b0c9d9ab01fe30fbab67c368903890ed.jpg",
+      "image_url": "https://prod-global-biz.popmart.com/globalAdmin/1792744113169_82c780a84340c5d5e1a37789e93c3877.jpg",
       "variants": [
         {
           "id": "12506",
@@ -6942,7 +6942,7 @@
       "platform": "popmart",
       "title": "Peach Riot Sugar Mode Series - Short Lanyard Charm",
       "url": "https://www.popmart.com/us/products/9431/Peach-Riot-Sugar-Mode-Series---Short-Lanyard-Charm",
-      "image_url": "https://prod-global-biz.popmart.com/globalAdmin/1792744113169_b0c9d9ab01fe30fbab67c368903890ed.jpg",
+      "image_url": "https://prod-global-biz.popmart.com/globalAdmin/1792744113169_82c780a84340c5d5e1a37789e93c3877.jpg",
       "variants": [
         {
           "id": "12541",

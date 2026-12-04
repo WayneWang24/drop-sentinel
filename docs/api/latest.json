@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-04T07:01:04.040297+00:00",
+  "updated_at": "2026-12-04T15:53:21.537342+00:00",
   "total_products": 282,
-  "available_products": 220,
+  "available_products": 219,
   "platforms": [
-    "social",
+    "popmart",
     "damai",
-    "popmart"
+    "social"
   ]
 }
