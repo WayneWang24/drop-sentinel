@@ -1,6 +1,6 @@
 {
   "platform": "popmart",
-  "timestamp": "2026-12-04T15:53:11.233530Z",
+  "timestamp": "2026-12-04T22:52:35.628777Z",
   "products": [
     {
       "id": "popmart_us_2064",
@@ -2135,7 +2135,7 @@
           "title": "Hirono",
           "price": 19.99,
           "currency": "USD",
-          "available": true,
+          "available": false,
           "sku": ""
         },
         {
