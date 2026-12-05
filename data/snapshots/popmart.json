@@ -1,6 +1,6 @@
 {
   "platform": "popmart",
-  "timestamp": "2026-12-05T12:53:45.414898Z",
+  "timestamp": "2026-12-05T21:01:14.361422Z",
   "products": [
     {
       "id": "popmart_us_2064",
@@ -972,7 +972,7 @@
           "title": "THE MONSTERS",
           "price": 26.99,
           "currency": "USD",
-          "available": true,
+          "available": false,
           "sku": ""
         },
         {
@@ -5700,7 +5700,7 @@
           "title": "POP MART",
           "price": 19.99,
           "currency": "USD",
-          "available": true,
+          "available": false,
           "sku": ""
         },
         {
@@ -6062,7 +6062,7 @@
           "title": "POP MART",
           "price": 49.99,
           "currency": "USD",
-          "available": true,
+          "available": false,
           "sku": ""
         },
         {
