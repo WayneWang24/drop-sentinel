@@ -1,6 +1,6 @@
 {
   "platform": "popmart",
-  "timestamp": "2026-12-06T18:52:07.298044Z",
+  "timestamp": "2026-12-07T00:47:13.883850Z",
   "products": [
     {
       "id": "popmart_us_2064",
@@ -980,7 +980,7 @@
           "title": "THE MONSTERS",
           "price": 161.94,
           "currency": "USD",
-          "available": true,
+          "available": false,
           "sku": ""
         }
       ],
@@ -1891,7 +1891,7 @@
           "title": "POP MART",
           "price": 19.99,
           "currency": "USD",
-          "available": true,
+          "available": false,
           "sku": ""
         },
         {
@@ -2143,7 +2143,7 @@
           "title": "Hirono",
           "price": 239.88,
           "currency": "USD",
-          "available": true,
+          "available": false,
           "sku": ""
         }
       ],
@@ -6179,7 +6179,7 @@
           "title": "POP MART",
           "price": 27.99,
           "currency": "USD",
-          "available": true,
+          "available": false,
           "sku": ""
         },
         {
