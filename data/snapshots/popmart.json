@@ -1,6 +1,6 @@
 {
   "platform": "popmart",
-  "timestamp": "2026-12-07T22:50:28.862824Z",
+  "timestamp": "2026-12-08T07:57:34.415550Z",
   "products": [
     {
       "id": "popmart_us_2064",
@@ -755,7 +755,7 @@
       "platform": "popmart",
       "title": "Hirono × Le Petit Prince Series Figures",
       "url": "https://www.popmart.com/us/products/1604/Hirono-×-Le-Petit-Prince-Series-Figures",
-      "image_url": "https://prod-global-biz.popmart.com/globalAdmin/1787647003450_c4ca4238a0b923820dcc509a6f75849b.jpg",
+      "image_url": "https://prod-global-biz.popmart.com/globalAdmin/1796702837178_675430d3bc41aad032eed404a78cefec.jpg",
       "variants": [
         {
           "id": "2617",
@@ -1210,7 +1210,6 @@
         }
       ],
       "tags": [
-        "new",
         "pop_mart"
       ],
       "created_at": null,
@@ -3246,7 +3245,7 @@
           "title": "POP MART",
           "price": 0.0,
           "currency": "USD",
-          "available": true,
+          "available": false,
           "sku": ""
         }
       ],
@@ -3270,29 +3269,6 @@
           "price": 99.99,
           "currency": "USD",
           "available": true,
-          "sku": ""
-        }
-      ],
-      "tags": [
-        "new",
-        "pop_mart"
-      ],
-      "created_at": null,
-      "updated_at": null
-    },
-    {
-      "id": "popmart_us_9986",
-      "platform": "popmart",
-      "title": "HOLIDAY GIFT SET LITE: THE MONSTERS",
-      "url": "https://www.popmart.com/us/products/9986/HOLIDAY-GIFT-SET-LITE:-THE-MONSTERS",
-      "image_url": "https://prod-global-biz.popmart.com/globalAdmin/1795764135482_bf1456e755ce998599e03fcfa8b1317a.jpg",
-      "variants": [
-        {
-          "id": "13355",
-          "title": "POP MART",
-          "price": 170.0,
-          "currency": "USD",
-          "available": false,
           "sku": ""
         }
       ],
@@ -8064,29 +8040,6 @@
           "id": "12238",
           "title": "POP MART",
           "price": 36.99,
-          "currency": "USD",
-          "available": true,
-          "sku": ""
-        }
-      ],
-      "tags": [
-        "new",
-        "pop_mart"
-      ],
-      "created_at": null,
-      "updated_at": null
-    },
-    {
-      "id": "popmart_us_9155",
-      "platform": "popmart",
-      "title": "Hirono × Harry Potter Series Figures",
-      "url": "https://www.popmart.com/us/products/9155/Hirono-×-Harry-Potter-Series-Figures",
-      "image_url": "https://prod-global-biz.popmart.com/globalAdmin/1790325842630_d583f5335334ad04635418a1f720acb4.jpg",
-      "variants": [
-        {
-          "id": "12211",
-          "title": "POP MART",
-          "price": 19.99,
           "currency": "USD",
           "available": true,
           "sku": ""
