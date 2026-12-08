@@ -1,6 +1,6 @@
 {
   "platform": "popmart",
-  "timestamp": "2026-12-08T07:57:34.415550Z",
+  "timestamp": "2026-12-08T19:58:46.774075Z",
   "products": [
     {
       "id": "popmart_us_2064",
@@ -912,7 +912,7 @@
           "title": "Demon Slayer",
           "price": 20.99,
           "currency": "USD",
-          "available": false,
+          "available": true,
           "sku": ""
         },
         {
@@ -920,7 +920,7 @@
           "title": "Demon Slayer",
           "price": 251.88,
           "currency": "USD",
-          "available": false,
+          "available": true,
           "sku": ""
         }
       ],
@@ -1770,7 +1770,7 @@
       "platform": "popmart",
       "title": "Marvel Heroic Era Series Figures",
       "url": "https://www.popmart.com/us/products/9777/Marvel-Heroic-Era-Series-Figures",
-      "image_url": "https://prod-global-biz.popmart.com/globalAdmin/1795400855623_7698dd66313f6a85a7bafaf832b678cb.jpg",
+      "image_url": "https://prod-global-biz.popmart.com/globalAdmin/1796718199769_25eea5a79abed052e7e394781e436893.jpg",
       "variants": [
         {
           "id": "13069",
@@ -3808,7 +3808,7 @@
       "platform": "popmart",
       "title": "Marvel Heroic Era Series Figures",
       "url": "https://www.popmart.com/us/products/9786/Marvel-Heroic-Era-Series-Figures",
-      "image_url": "https://prod-global-biz.popmart.com/globalAdmin/1795400855623_7698dd66313f6a85a7bafaf832b678cb.jpg",
+      "image_url": "https://prod-global-biz.popmart.com/globalAdmin/1796718199769_25eea5a79abed052e7e394781e436893.jpg",
       "variants": [
         {
           "id": "13083",
