@@ -1,6 +1,6 @@
 {
   "platform": "popmart",
-  "timestamp": "2026-12-11T00:42:50.025192Z",
+  "timestamp": "2026-12-11T15:48:08.888637Z",
   "products": [
     {
       "id": "popmart_us_2064",
@@ -1258,7 +1258,7 @@
           "title": "POP MART",
           "price": 19.99,
           "currency": "USD",
-          "available": false,
+          "available": true,
           "sku": ""
         },
         {
@@ -2657,6 +2657,198 @@
       "updated_at": null
     },
     {
+      "id": "popmart_us_10061",
+      "platform": "popmart",
+      "title": "MOLLY MEANT TO BE Series - Vinyl Plush Pendant Blind Box",
+      "url": "https://www.popmart.com/us/products/10061/MOLLY-MEANT-TO-BE-Series---Vinyl-Plush-Pendant-Blind-Box",
+      "image_url": "https://prod-global-biz.popmart.com/globalAdmin/1796375685793_450aed70260c60e6a6a7bc5e1bccb809.jpg",
+      "variants": [
+        {
+          "id": "13438",
+          "title": "POP MART",
+          "price": 26.99,
+          "currency": "USD",
+          "available": true,
+          "sku": ""
+        },
+        {
+          "id": "13439",
+          "title": "POP MART",
+          "price": 161.94,
+          "currency": "USD",
+          "available": true,
+          "sku": ""
+        }
+      ],
+      "tags": [
+        "new",
+        "pop_mart"
+      ],
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": "popmart_us_10074",
+      "platform": "popmart",
+      "title": "MOLLY MEANT TO BE Series - Vinyl Plush Pendant Blind Box",
+      "url": "https://www.popmart.com/us/products/10074/MOLLY-MEANT-TO-BE-Series---Vinyl-Plush-Pendant-Blind-Box",
+      "image_url": "https://prod-global-biz.popmart.com/globalAdmin/1796375685793_450aed70260c60e6a6a7bc5e1bccb809.jpg",
+      "variants": [
+        {
+          "id": "13455",
+          "title": "POP MART",
+          "price": 26.99,
+          "currency": "USD",
+          "available": true,
+          "sku": ""
+        }
+      ],
+      "tags": [
+        "new",
+        "pop_mart"
+      ],
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": "popmart_us_10060",
+      "platform": "popmart",
+      "title": "MOLLY MEANT TO BE Series‑Vinyl Plush Doll",
+      "url": "https://www.popmart.com/us/products/10060/MOLLY-MEANT-TO-BE-Series‑Vinyl-Plush-Doll",
+      "image_url": "https://prod-global-biz.popmart.com/globalAdmin/1796371509571_291884a6cc2c54b5a35abadc6832175b.jpg",
+      "variants": [
+        {
+          "id": "13437",
+          "title": "POP MART",
+          "price": 79.99,
+          "currency": "USD",
+          "available": true,
+          "sku": ""
+        }
+      ],
+      "tags": [
+        "new",
+        "pop_mart"
+      ],
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": "popmart_us_10057",
+      "platform": "popmart",
+      "title": "Hirono × Casa Batlló Collaboration Figurine",
+      "url": "https://www.popmart.com/us/products/10057/Hirono-×-Casa-Batlló-Collaboration-Figurine",
+      "image_url": "https://prod-global-biz.popmart.com/globalAdmin/1796370739373_4910eaa239e7eb27954a0967226ebb6d.jpg",
+      "variants": [
+        {
+          "id": "13434",
+          "title": "POP MART",
+          "price": 129.99,
+          "currency": "USD",
+          "available": false,
+          "sku": ""
+        }
+      ],
+      "tags": [
+        "new",
+        "pop_mart"
+      ],
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": "popmart_us_10059",
+      "platform": "popmart",
+      "title": "MEGA SPACE MOLLY × CLOT Fortune Vinyl Pendant",
+      "url": "https://www.popmart.com/us/products/10059/MEGA-SPACE-MOLLY-×-CLOT-Fortune-Vinyl-Pendant",
+      "image_url": "https://prod-global-biz.popmart.com/globalAdmin/1796371211525_a764ca25f323da7be510b87b312fd545.jpg",
+      "variants": [
+        {
+          "id": "13436",
+          "title": "POP MART",
+          "price": 46.99,
+          "currency": "USD",
+          "available": false,
+          "sku": ""
+        }
+      ],
+      "tags": [
+        "new",
+        "pop_mart"
+      ],
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": "popmart_us_10058",
+      "platform": "popmart",
+      "title": "MEGA CRYBABY 400% The Heart Guardian",
+      "url": "https://www.popmart.com/us/products/10058/MEGA-CRYBABY-400%-The-Heart-Guardian",
+      "image_url": "https://prod-global-biz.popmart.com/globalAdmin/1796371048015_d99316ed9fa2cae8ae8568086d17158a.jpg",
+      "variants": [
+        {
+          "id": "13435",
+          "title": "POP MART",
+          "price": 249.9,
+          "currency": "USD",
+          "available": false,
+          "sku": ""
+        }
+      ],
+      "tags": [
+        "new",
+        "pop_mart"
+      ],
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": "popmart_us_10062",
+      "platform": "popmart",
+      "title": "MEGA ROYAL MOLLY 1000% 20th Anniversary",
+      "url": "https://www.popmart.com/us/products/10062/MEGA-ROYAL-MOLLY-1000%-20th-Anniversary",
+      "image_url": "https://prod-global-biz.popmart.com/globalAdmin/1796374188138_87de816cb46548a6494a1163384c0183.jpg",
+      "variants": [
+        {
+          "id": "13440",
+          "title": "POP MART",
+          "price": 999.9,
+          "currency": "USD",
+          "available": false,
+          "sku": ""
+        }
+      ],
+      "tags": [
+        "new",
+        "pop_mart"
+      ],
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": "popmart_us_10063",
+      "platform": "popmart",
+      "title": "MOLLY 20th Anniversary Exhibition Exclusive Mini Bag",
+      "url": "https://www.popmart.com/us/products/10063/MOLLY-20th-Anniversary-Exhibition-Exclusive-Mini-Bag",
+      "image_url": "https://prod-global-biz.popmart.com/globalAdmin/1796374407965_2004f34d5ac7bed3f7a0365c51f7c0e2.jpg",
+      "variants": [
+        {
+          "id": "13441",
+          "title": "POP MART",
+          "price": 21.99,
+          "currency": "USD",
+          "available": true,
+          "sku": ""
+        }
+      ],
+      "tags": [
+        "new",
+        "pop_mart"
+      ],
+      "created_at": null,
+      "updated_at": null
+    },
+    {
       "id": "popmart_us_9930",
       "platform": "popmart",
       "title": "Hirono Between Places Series Plush Doll Pendant",
@@ -3615,7 +3807,7 @@
           "title": "POP MART",
           "price": 29.99,
           "currency": "USD",
-          "available": true,
+          "available": false,
           "sku": ""
         }
       ],
@@ -8041,7 +8233,7 @@
           "title": "POP MART",
           "price": 36.99,
           "currency": "USD",
-          "available": true,
+          "available": false,
           "sku": ""
         }
       ],
