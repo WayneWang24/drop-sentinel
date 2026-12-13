@@ -1,6 +1,6 @@
 {
   "platform": "popmart",
-  "timestamp": "2026-12-12T23:33:17.645634Z",
+  "timestamp": "2026-12-13T10:16:28.524474Z",
   "products": [
     {
       "id": "popmart_us_2064",
@@ -2527,7 +2527,7 @@
           "title": "Nyota",
           "price": 19.99,
           "currency": "USD",
-          "available": true,
+          "available": false,
           "sku": ""
         },
         {
@@ -4438,7 +4438,7 @@
           "title": "POP MART",
           "price": 99.99,
           "currency": "USD",
-          "available": true,
+          "available": false,
           "sku": ""
         }
       ],
@@ -7902,7 +7902,7 @@
           "title": "POP MART",
           "price": 21.99,
           "currency": "USD",
-          "available": true,
+          "available": false,
           "sku": ""
         }
       ],
