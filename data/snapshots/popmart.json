@@ -1,6 +1,6 @@
 {
   "platform": "popmart",
-  "timestamp": "2026-12-14T02:03:32.217463Z",
+  "timestamp": "2026-12-14T17:16:30.027703Z",
   "products": [
     {
       "id": "popmart_us_2064",
@@ -912,7 +912,7 @@
           "title": "Demon Slayer",
           "price": 20.99,
           "currency": "USD",
-          "available": false,
+          "available": true,
           "sku": ""
         },
         {
@@ -920,7 +920,7 @@
           "title": "Demon Slayer",
           "price": 251.88,
           "currency": "USD",
-          "available": false,
+          "available": true,
           "sku": ""
         }
       ],
@@ -1564,7 +1564,7 @@
           "title": "POP MART",
           "price": 39.99,
           "currency": "USD",
-          "available": false,
+          "available": true,
           "sku": ""
         },
         {
@@ -1572,7 +1572,7 @@
           "title": "POP MART",
           "price": 239.94,
           "currency": "USD",
-          "available": false,
+          "available": true,
           "sku": ""
         }
       ],
@@ -2645,7 +2645,7 @@
           "title": "POP MART",
           "price": 29.99,
           "currency": "USD",
-          "available": true,
+          "available": false,
           "sku": ""
         }
       ],
@@ -2676,7 +2676,7 @@
           "title": "POP MART",
           "price": 161.94,
           "currency": "USD",
-          "available": false,
+          "available": true,
           "sku": ""
         }
       ],
@@ -5922,7 +5922,7 @@
           "title": "POP MART",
           "price": 109.99,
           "currency": "USD",
-          "available": true,
+          "available": false,
           "sku": ""
         }
       ],
@@ -6770,7 +6770,7 @@
           "title": "POP MART",
           "price": 21.99,
           "currency": "USD",
-          "available": false,
+          "available": true,
           "sku": ""
         },
         {
