@@ -1,6 +1,6 @@
 {
   "platform": "popmart",
-  "timestamp": "2026-12-17T10:31:13.033116Z",
+  "timestamp": "2026-12-17T16:55:29.661379Z",
   "products": [
     {
       "id": "popmart_us_2064",
@@ -5949,7 +5949,7 @@
           "title": "POP MART",
           "price": 131.94,
           "currency": "USD",
-          "available": true,
+          "available": false,
           "sku": ""
         }
       ],
@@ -6859,7 +6859,7 @@
           "title": "POP MART",
           "price": 79.99,
           "currency": "USD",
-          "available": true,
+          "available": false,
           "sku": ""
         }
       ],
