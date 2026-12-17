@@ -1,6 +1,6 @@
 {
   "platform": "popmart",
-  "timestamp": "2026-12-16T23:33:38.857925Z",
+  "timestamp": "2026-12-17T03:31:18.783658Z",
   "products": [
     {
       "id": "popmart_us_2064",
@@ -1215,6 +1215,126 @@
       "updated_at": null
     },
     {
+      "id": "popmart_us_9930",
+      "platform": "popmart",
+      "title": "Hirono Between Places Series Plush Doll Pendant",
+      "url": "https://www.popmart.com/us/products/9930/Hirono-Between-Places-Series-Plush-Doll-Pendant",
+      "image_url": "https://prod-global-biz.popmart.com/globalAdmin/1796033713605_43dfb2b5b5fc8dc4e92e9432e38fc1a8.jpg",
+      "variants": [
+        {
+          "id": "13293",
+          "title": "POP MART",
+          "price": 26.99,
+          "currency": "USD",
+          "available": true,
+          "sku": ""
+        },
+        {
+          "id": "13294",
+          "title": "POP MART",
+          "price": 161.94,
+          "currency": "USD",
+          "available": true,
+          "sku": ""
+        }
+      ],
+      "tags": [
+        "new",
+        "pop_mart"
+      ],
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": "popmart_us_9865",
+      "platform": "popmart",
+      "title": "θ SKULLPANDA WHO'S ONLINE? Series Plush Doll Pendant",
+      "url": "https://www.popmart.com/us/products/9865/θ-SKULLPANDA-WHO'S-ONLINE?-Series-Plush-Doll-Pendant",
+      "image_url": "https://prod-global-biz.popmart.com/globalAdmin/1795400224257_c54ced171f95864377a9f9bce599c471.jpg",
+      "variants": [
+        {
+          "id": "13209",
+          "title": "POP MART",
+          "price": 29.99,
+          "currency": "USD",
+          "available": true,
+          "sku": ""
+        },
+        {
+          "id": "13210",
+          "title": "POP MART",
+          "price": 239.92,
+          "currency": "USD",
+          "available": true,
+          "sku": ""
+        }
+      ],
+      "tags": [
+        "new",
+        "pop_mart"
+      ],
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": "popmart_us_5812",
+      "platform": "popmart",
+      "title": "SKULLPANDA × My Little Pony Series Plush Doll Pendant",
+      "url": "https://www.popmart.com/us/products/5812/SKULLPANDA-×-My-Little-Pony-Series-Plush-Doll-Pendant",
+      "image_url": "https://prod-global-biz.popmart.com/globalAdmin/1785307849197_c4ca4238a0b923820dcc509a6f75849b.jpg",
+      "variants": [
+        {
+          "id": "8193",
+          "title": "SKULLPANDA",
+          "price": 36.99,
+          "currency": "USD",
+          "available": true,
+          "sku": ""
+        },
+        {
+          "id": "8194",
+          "title": "SKULLPANDA",
+          "price": 221.94,
+          "currency": "USD",
+          "available": true,
+          "sku": ""
+        }
+      ],
+      "tags": [
+        "skullpanda"
+      ],
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": "popmart_us_8340",
+      "platform": "popmart",
+      "title": "θ SKULLPANDA Off Mode Series Plush Doll Pendant",
+      "url": "https://www.popmart.com/us/products/8340/θ-SKULLPANDA-Off-Mode-Series-Plush-Doll-Pendant",
+      "image_url": "https://prod-global-biz.popmart.com/globalAdmin/1785310537917_05ed216de61315dc07ebaade1b6c5bec.jpg",
+      "variants": [
+        {
+          "id": "11171",
+          "title": "θ SKULLPANDA Off Mode Series Plush Doll Pendant",
+          "price": 19.99,
+          "currency": "USD",
+          "available": true,
+          "sku": ""
+        },
+        {
+          "id": "11172",
+          "title": "θ SKULLPANDA Off Mode Series Plush Doll Pendant",
+          "price": 239.88,
+          "currency": "USD",
+          "available": true,
+          "sku": ""
+        }
+      ],
+      "tags": [],
+      "created_at": null,
+      "updated_at": null
+    },
+    {
       "id": "popmart_us_9670",
       "platform": "popmart",
       "title": "The Powerpuff Girls × DC Series Plush Pendant",
@@ -1235,37 +1355,6 @@
           "price": 161.94,
           "currency": "USD",
           "available": true,
-          "sku": ""
-        }
-      ],
-      "tags": [
-        "new",
-        "pop_mart"
-      ],
-      "created_at": null,
-      "updated_at": null
-    },
-    {
-      "id": "popmart_us_9413",
-      "platform": "popmart",
-      "title": "Peach Riot Sugar Mode Series Figures",
-      "url": "https://www.popmart.com/us/products/9413/Peach-Riot-Sugar-Mode-Series-Figures",
-      "image_url": "https://prod-global-biz.popmart.com/globalAdmin/1793773547729_219d216acd8e41253c4ee0d8b60115b2.jpg",
-      "variants": [
-        {
-          "id": "12514",
-          "title": "POP MART",
-          "price": 19.99,
-          "currency": "USD",
-          "available": false,
-          "sku": ""
-        },
-        {
-          "id": "12515",
-          "title": "POP MART",
-          "price": 239.88,
-          "currency": "USD",
-          "available": false,
           "sku": ""
         }
       ],
@@ -1303,66 +1392,6 @@
       "tags": [
         "new",
         "pop_mart"
-      ],
-      "created_at": null,
-      "updated_at": null
-    },
-    {
-      "id": "popmart_us_8962",
-      "platform": "popmart",
-      "title": "VALORANT Classic Agents Series Figures",
-      "url": "https://www.popmart.com/us/products/8962/VALORANT-Classic-Agents-Series-Figures",
-      "image_url": "https://prod-global-biz.popmart.com/globalAdmin/1792055198112_738b32f41aaf4ad72bc6001e02910ff9.jpg",
-      "variants": [
-        {
-          "id": "11973",
-          "title": "POP MART",
-          "price": 19.99,
-          "currency": "USD",
-          "available": false,
-          "sku": ""
-        },
-        {
-          "id": "11974",
-          "title": "POP MART",
-          "price": 239.88,
-          "currency": "USD",
-          "available": false,
-          "sku": ""
-        }
-      ],
-      "tags": [
-        "pop_mart"
-      ],
-      "created_at": null,
-      "updated_at": null
-    },
-    {
-      "id": "popmart_us_5812",
-      "platform": "popmart",
-      "title": "SKULLPANDA × My Little Pony Series Plush Doll Pendant",
-      "url": "https://www.popmart.com/us/products/5812/SKULLPANDA-×-My-Little-Pony-Series-Plush-Doll-Pendant",
-      "image_url": "https://prod-global-biz.popmart.com/globalAdmin/1785307849197_c4ca4238a0b923820dcc509a6f75849b.jpg",
-      "variants": [
-        {
-          "id": "8193",
-          "title": "SKULLPANDA",
-          "price": 36.99,
-          "currency": "USD",
-          "available": true,
-          "sku": ""
-        },
-        {
-          "id": "8194",
-          "title": "SKULLPANDA",
-          "price": 221.94,
-          "currency": "USD",
-          "available": true,
-          "sku": ""
-        }
-      ],
-      "tags": [
-        "skullpanda"
       ],
       "created_at": null,
       "updated_at": null
@@ -1765,37 +1794,6 @@
       "updated_at": null
     },
     {
-      "id": "popmart_us_9777",
-      "platform": "popmart",
-      "title": "Marvel Heroic Era Series Figures",
-      "url": "https://www.popmart.com/us/products/9777/Marvel-Heroic-Era-Series-Figures",
-      "image_url": "https://prod-global-biz.popmart.com/globalAdmin/1796718199769_25eea5a79abed052e7e394781e436893.jpg",
-      "variants": [
-        {
-          "id": "13069",
-          "title": "POP MART",
-          "price": 19.99,
-          "currency": "USD",
-          "available": false,
-          "sku": ""
-        },
-        {
-          "id": "13070",
-          "title": "POP MART",
-          "price": 239.88,
-          "currency": "USD",
-          "available": false,
-          "sku": ""
-        }
-      ],
-      "tags": [
-        "new",
-        "pop_mart"
-      ],
-      "created_at": null,
-      "updated_at": null
-    },
-    {
       "id": "popmart_us_8247",
       "platform": "popmart",
       "title": "Hirono Mist-Walker Series - Plush Doll Pendant",
@@ -1982,64 +1980,6 @@
       "updated_at": null
     },
     {
-      "id": "popmart_us_8340",
-      "platform": "popmart",
-      "title": "θ SKULLPANDA Off Mode Series Plush Doll Pendant",
-      "url": "https://www.popmart.com/us/products/8340/θ-SKULLPANDA-Off-Mode-Series-Plush-Doll-Pendant",
-      "image_url": "https://prod-global-biz.popmart.com/globalAdmin/1785310537917_05ed216de61315dc07ebaade1b6c5bec.jpg",
-      "variants": [
-        {
-          "id": "11171",
-          "title": "θ SKULLPANDA Off Mode Series Plush Doll Pendant",
-          "price": 19.99,
-          "currency": "USD",
-          "available": true,
-          "sku": ""
-        },
-        {
-          "id": "11172",
-          "title": "θ SKULLPANDA Off Mode Series Plush Doll Pendant",
-          "price": 239.88,
-          "currency": "USD",
-          "available": true,
-          "sku": ""
-        }
-      ],
-      "tags": [],
-      "created_at": null,
-      "updated_at": null
-    },
-    {
-      "id": "popmart_us_5166",
-      "platform": "popmart",
-      "title": "Hirono Road Journal Series-Plush Doll Pendant Blind Box",
-      "url": "https://www.popmart.com/us/products/5166/Hirono-Road-Journal-Series-Plush-Doll-Pendant-Blind-Box",
-      "image_url": "https://prod-global-biz.popmart.com/globalAdmin/1785322607828_a365144942c74b86433a0af1c63446cb.jpg",
-      "variants": [
-        {
-          "id": "7411",
-          "title": "Hirono",
-          "price": 29.99,
-          "currency": "USD",
-          "available": false,
-          "sku": ""
-        },
-        {
-          "id": "7410",
-          "title": "Hirono",
-          "price": 179.94,
-          "currency": "USD",
-          "available": false,
-          "sku": ""
-        }
-      ],
-      "tags": [
-        "hirono"
-      ],
-      "created_at": null,
-      "updated_at": null
-    },
-    {
       "id": "popmart_us_3021",
       "platform": "popmart",
       "title": "THE MONSTERS Big into Energy Series-ROCK THE UNIVERSE Vinyl Plush Doll",
@@ -2112,36 +2052,6 @@
           "price": 119.94,
           "currency": "USD",
           "available": true,
-          "sku": ""
-        }
-      ],
-      "tags": [
-        "hirono"
-      ],
-      "created_at": null,
-      "updated_at": null
-    },
-    {
-      "id": "popmart_us_6071",
-      "platform": "popmart",
-      "title": "Hirono Tamed Wildgrass Series Figures",
-      "url": "https://www.popmart.com/us/products/6071/Hirono-Tamed-Wildgrass-Series-Figures",
-      "image_url": "https://prod-global-biz.popmart.com/globalAdmin/1785748903980_e124416745983233030e957a8ea6f2d5.jpg",
-      "variants": [
-        {
-          "id": "8532",
-          "title": "Hirono",
-          "price": 19.99,
-          "currency": "USD",
-          "available": false,
-          "sku": ""
-        },
-        {
-          "id": "8533",
-          "title": "Hirono",
-          "price": 239.88,
-          "currency": "USD",
-          "available": false,
           "sku": ""
         }
       ],
@@ -2601,54 +2511,105 @@
       "updated_at": null
     },
     {
-      "id": "popmart_us_6201",
+      "id": "popmart_us_8908",
       "platform": "popmart",
-      "title": "SKULLPANDA Petals in Four Acts Series Figures",
-      "url": "https://www.popmart.com/us/products/6201/SKULLPANDA-Petals-in-Four-Acts-Series-Figures",
-      "image_url": "https://prod-global-biz.popmart.com/globalAdmin/1785727392292_4293f79f17d0c4561106d6713cfa5c2b.jpg",
+      "title": "DUCKOO In the Kitchen Series",
+      "url": "https://www.popmart.com/us/products/8908/DUCKOO-In-the-Kitchen-Series",
+      "image_url": "https://prod-global-biz.popmart.com/globalAdmin/1789201626733_c9f0f895fb98ab9159f51fd0297e236d.jpg",
       "variants": [
         {
-          "id": "8716",
-          "title": "SKULLPANDA",
-          "price": 19.99,
+          "id": "11906",
+          "title": "POP MART",
+          "price": 17.99,
           "currency": "USD",
-          "available": false,
+          "available": true,
           "sku": ""
         },
         {
-          "id": "8717",
-          "title": "SKULLPANDA",
-          "price": 239.88,
+          "id": "11907",
+          "title": "POP MART",
+          "price": 215.88,
           "currency": "USD",
-          "available": false,
+          "available": true,
           "sku": ""
         }
       ],
       "tags": [
-        "skullpanda"
+        "pop_mart"
       ],
       "created_at": null,
       "updated_at": null
     },
     {
-      "id": "popmart_us_9666",
+      "id": "popmart_us_1607",
       "platform": "popmart",
-      "title": "Hirono × UV WWR Square Garden Patrol Figure",
-      "url": "https://www.popmart.com/us/products/9666/Hirono-×-UV-WWR-Square-Garden-Patrol-Figure",
-      "image_url": "https://prod-global-biz.popmart.com/globalAdmin/1793953339206_427ad1dfc3feab2fbbf259b4f00ce4b6.jpg",
+      "title": "THE MONSTERS - ANGEL IN CLOUDS Vinyl Face Doll",
+      "url": "https://www.popmart.com/us/products/1607/THE-MONSTERS---ANGEL-IN-CLOUDS-Vinyl-Face-Doll",
+      "image_url": "https://prod-america-res.popmart.com/default/20241014_112618_048289____the-monsters-angel-in-clouds-vinyl-face-doll-designer-figurines-pop-mart-us-scene-1_____1199x1200.jpg",
       "variants": [
         {
-          "id": "12866",
-          "title": "POP MART",
-          "price": 29.99,
+          "id": "2622",
+          "title": "THE MONSTERS",
+          "price": 299.99,
           "currency": "USD",
-          "available": false,
+          "available": true,
           "sku": ""
         }
       ],
       "tags": [
-        "new",
-        "pop_mart"
+        "the_monsters"
+      ],
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": "popmart_us_5741",
+      "platform": "popmart",
+      "title": "Twinkle Twinkle Crush On You Series-Vinyl Plush Doll Gift Box",
+      "url": "https://www.popmart.com/us/products/5741/Twinkle-Twinkle-Crush-On-You-Series-Vinyl-Plush-Doll-Gift-Box",
+      "image_url": "https://prod-global-biz.popmart.com/globalAdmin/1784254544473_5ed1cca1a774c373c886fa504eb66165.jpg",
+      "variants": [
+        {
+          "id": "8097",
+          "title": "Twinkle Twinkle",
+          "price": 189.99,
+          "currency": "USD",
+          "available": true,
+          "sku": ""
+        }
+      ],
+      "tags": [
+        "twinkle_twinkle"
+      ],
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": "popmart_us_6098",
+      "platform": "popmart",
+      "title": "Residents of Bikini Bottom-Whimsical Plush Part 2",
+      "url": "https://www.popmart.com/us/products/6098/Residents-of-Bikini-Bottom-Whimsical-Plush-Part-2",
+      "image_url": "https://prod-global-biz.popmart.com/globalAdmin/1785749813104_c0b96817110d75912a0dc252839a3ef4.jpg",
+      "variants": [
+        {
+          "id": "8577",
+          "title": "SpongeBob",
+          "price": 19.99,
+          "currency": "USD",
+          "available": true,
+          "sku": ""
+        },
+        {
+          "id": "8576",
+          "title": "SpongeBob",
+          "price": 119.94,
+          "currency": "USD",
+          "available": true,
+          "sku": ""
+        }
+      ],
+      "tags": [
+        "spongebob"
       ],
       "created_at": null,
       "updated_at": null
@@ -2835,37 +2796,6 @@
           "price": 21.99,
           "currency": "USD",
           "available": false,
-          "sku": ""
-        }
-      ],
-      "tags": [
-        "new",
-        "pop_mart"
-      ],
-      "created_at": null,
-      "updated_at": null
-    },
-    {
-      "id": "popmart_us_9930",
-      "platform": "popmart",
-      "title": "Hirono Between Places Series Plush Doll Pendant",
-      "url": "https://www.popmart.com/us/products/9930/Hirono-Between-Places-Series-Plush-Doll-Pendant",
-      "image_url": "https://prod-global-biz.popmart.com/globalAdmin/1796033713605_43dfb2b5b5fc8dc4e92e9432e38fc1a8.jpg",
-      "variants": [
-        {
-          "id": "13293",
-          "title": "POP MART",
-          "price": 26.99,
-          "currency": "USD",
-          "available": true,
-          "sku": ""
-        },
-        {
-          "id": "13294",
-          "title": "POP MART",
-          "price": 161.94,
-          "currency": "USD",
-          "available": true,
           "sku": ""
         }
       ],
@@ -3342,7 +3272,7 @@
           "title": "POP MART",
           "price": 0.0,
           "currency": "USD",
-          "available": true,
+          "available": false,
           "sku": ""
         }
       ],
@@ -3365,7 +3295,7 @@
           "title": "POP MART",
           "price": 0.0,
           "currency": "USD",
-          "available": true,
+          "available": false,
           "sku": ""
         }
       ],
@@ -3479,37 +3409,6 @@
           "id": "13348",
           "title": "POP MART",
           "price": 44.99,
-          "currency": "USD",
-          "available": true,
-          "sku": ""
-        }
-      ],
-      "tags": [
-        "new",
-        "pop_mart"
-      ],
-      "created_at": null,
-      "updated_at": null
-    },
-    {
-      "id": "popmart_us_9865",
-      "platform": "popmart",
-      "title": "θ SKULLPANDA WHO'S ONLINE? Series Plush Doll Pendant",
-      "url": "https://www.popmart.com/us/products/9865/θ-SKULLPANDA-WHO'S-ONLINE?-Series-Plush-Doll-Pendant",
-      "image_url": "https://prod-global-biz.popmart.com/globalAdmin/1795400224257_c54ced171f95864377a9f9bce599c471.jpg",
-      "variants": [
-        {
-          "id": "13209",
-          "title": "POP MART",
-          "price": 29.99,
-          "currency": "USD",
-          "available": true,
-          "sku": ""
-        },
-        {
-          "id": "13210",
-          "title": "POP MART",
-          "price": 239.92,
           "currency": "USD",
           "available": true,
           "sku": ""
@@ -3980,6 +3879,37 @@
           "id": "13081",
           "title": "POP MART",
           "price": 39.99,
+          "currency": "USD",
+          "available": false,
+          "sku": ""
+        }
+      ],
+      "tags": [
+        "new",
+        "pop_mart"
+      ],
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": "popmart_us_9777",
+      "platform": "popmart",
+      "title": "Marvel Heroic Era Series Figures",
+      "url": "https://www.popmart.com/us/products/9777/Marvel-Heroic-Era-Series-Figures",
+      "image_url": "https://prod-global-biz.popmart.com/globalAdmin/1796718199769_25eea5a79abed052e7e394781e436893.jpg",
+      "variants": [
+        {
+          "id": "13069",
+          "title": "POP MART",
+          "price": 19.99,
+          "currency": "USD",
+          "available": false,
+          "sku": ""
+        },
+        {
+          "id": "13070",
+          "title": "POP MART",
+          "price": 239.88,
           "currency": "USD",
           "available": false,
           "sku": ""
@@ -5823,6 +5753,29 @@
       "updated_at": null
     },
     {
+      "id": "popmart_us_9666",
+      "platform": "popmart",
+      "title": "Hirono × UV WWR Square Garden Patrol Figure",
+      "url": "https://www.popmart.com/us/products/9666/Hirono-×-UV-WWR-Square-Garden-Patrol-Figure",
+      "image_url": "https://prod-global-biz.popmart.com/globalAdmin/1793953339206_427ad1dfc3feab2fbbf259b4f00ce4b6.jpg",
+      "variants": [
+        {
+          "id": "12866",
+          "title": "POP MART",
+          "price": 29.99,
+          "currency": "USD",
+          "available": false,
+          "sku": ""
+        }
+      ],
+      "tags": [
+        "new",
+        "pop_mart"
+      ],
+      "created_at": null,
+      "updated_at": null
+    },
+    {
       "id": "popmart_us_9671",
       "platform": "popmart",
       "title": "POP BEAN Wishes Come True Series",
@@ -6597,6 +6550,37 @@
           "id": "12712",
           "title": "POP MART",
           "price": 27.99,
+          "currency": "USD",
+          "available": false,
+          "sku": ""
+        }
+      ],
+      "tags": [
+        "new",
+        "pop_mart"
+      ],
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": "popmart_us_9413",
+      "platform": "popmart",
+      "title": "Peach Riot Sugar Mode Series Figures",
+      "url": "https://www.popmart.com/us/products/9413/Peach-Riot-Sugar-Mode-Series-Figures",
+      "image_url": "https://prod-global-biz.popmart.com/globalAdmin/1793773547729_219d216acd8e41253c4ee0d8b60115b2.jpg",
+      "variants": [
+        {
+          "id": "12514",
+          "title": "POP MART",
+          "price": 19.99,
+          "currency": "USD",
+          "available": false,
+          "sku": ""
+        },
+        {
+          "id": "12515",
+          "title": "POP MART",
+          "price": 239.88,
           "currency": "USD",
           "available": false,
           "sku": ""
