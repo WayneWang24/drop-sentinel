@@ -1,6 +1,6 @@
 {
   "platform": "popmart",
-  "timestamp": "2026-12-18T00:00:00.025160Z",
+  "timestamp": "2026-12-18T04:25:36.890321Z",
   "products": [
     {
       "id": "popmart_us_2064",
@@ -2615,6 +2615,384 @@
       "updated_at": null
     },
     {
+      "id": "popmart_us_10078",
+      "platform": "popmart",
+      "title": "My Melody™ and Kuromi™ Bestie Time Series Plush Doll Pendant",
+      "url": "https://www.popmart.com/us/products/10078/My-Melody™-and-Kuromi™-Bestie-Time-Series-Plush-Doll-Pendant",
+      "image_url": "https://prod-global-biz.popmart.com/globalAdmin/1796978429122_63582be1695fdc72005a1986460ecffe.jpg",
+      "variants": [
+        {
+          "id": "13462",
+          "title": "POP MART",
+          "price": 29.99,
+          "currency": "USD",
+          "available": true,
+          "sku": ""
+        },
+        {
+          "id": "13463",
+          "title": "POP MART",
+          "price": 179.94,
+          "currency": "USD",
+          "available": true,
+          "sku": ""
+        }
+      ],
+      "tags": [
+        "new",
+        "pop_mart"
+      ],
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": "popmart_us_10134",
+      "platform": "popmart",
+      "title": "My Melody™ and Kuromi™ Bestie Time Series Plush Doll Pendant",
+      "url": "https://www.popmart.com/us/products/10134/My-Melody™-and-Kuromi™-Bestie-Time-Series-Plush-Doll-Pendant",
+      "image_url": "https://prod-global-biz.popmart.com/globalAdmin/1796978429122_63582be1695fdc72005a1986460ecffe.jpg",
+      "variants": [
+        {
+          "id": "13538",
+          "title": "POP MART",
+          "price": 29.99,
+          "currency": "USD",
+          "available": true,
+          "sku": ""
+        }
+      ],
+      "tags": [
+        "new",
+        "pop_mart"
+      ],
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": "popmart_us_10072",
+      "platform": "popmart",
+      "title": "Hirono × Wu Tiao Ren John Plush Doll Pendant",
+      "url": "https://www.popmart.com/us/products/10072/Hirono-×-Wu-Tiao-Ren-John-Plush-Doll-Pendant",
+      "image_url": "https://prod-global-biz.popmart.com/globalAdmin/1796976686236_29ee185ba0e6babd03c7a78304902f41.jpg",
+      "variants": [
+        {
+          "id": "13452",
+          "title": "POP MART",
+          "price": 29.99,
+          "currency": "USD",
+          "available": false,
+          "sku": ""
+        }
+      ],
+      "tags": [
+        "new",
+        "pop_mart"
+      ],
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": "popmart_us_10077",
+      "platform": "popmart",
+      "title": "Zsiga Little Attitude Series - Plush Doll Pendant",
+      "url": "https://www.popmart.com/us/products/10077/Zsiga-Little-Attitude-Series---Plush-Doll-Pendant",
+      "image_url": "https://prod-global-biz.popmart.com/globalAdmin/1797406707910_5013041d918ac1e6959ab552d71b687e.jpg",
+      "variants": [
+        {
+          "id": "13460",
+          "title": "POP MART",
+          "price": 29.99,
+          "currency": "USD",
+          "available": true,
+          "sku": ""
+        },
+        {
+          "id": "13461",
+          "title": "POP MART",
+          "price": 239.92,
+          "currency": "USD",
+          "available": true,
+          "sku": ""
+        }
+      ],
+      "tags": [
+        "new",
+        "pop_mart"
+      ],
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": "popmart_us_10133",
+      "platform": "popmart",
+      "title": "Zsiga Little Attitude Series - Plush Doll Pendant",
+      "url": "https://www.popmart.com/us/products/10133/Zsiga-Little-Attitude-Series---Plush-Doll-Pendant",
+      "image_url": "https://prod-global-biz.popmart.com/globalAdmin/1797406707910_5013041d918ac1e6959ab552d71b687e.jpg",
+      "variants": [
+        {
+          "id": "13537",
+          "title": "POP MART",
+          "price": 29.99,
+          "currency": "USD",
+          "available": true,
+          "sku": ""
+        }
+      ],
+      "tags": [
+        "new",
+        "pop_mart"
+      ],
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": "popmart_us_10073",
+      "platform": "popmart",
+      "title": "KUBO Colors of My Own Series - Vinyl Plush Pendant Blind Box",
+      "url": "https://www.popmart.com/us/products/10073/KUBO-Colors-of-My-Own-Series---Vinyl-Plush-Pendant-Blind-Box",
+      "image_url": "https://prod-global-biz.popmart.com/globalAdmin/1796980085359_8b9c66a2e9b815baaffa696d110f441b.jpg",
+      "variants": [
+        {
+          "id": "13453",
+          "title": "POP MART",
+          "price": 26.99,
+          "currency": "USD",
+          "available": true,
+          "sku": ""
+        },
+        {
+          "id": "13454",
+          "title": "POP MART",
+          "price": 161.94,
+          "currency": "USD",
+          "available": true,
+          "sku": ""
+        }
+      ],
+      "tags": [
+        "new",
+        "pop_mart"
+      ],
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": "popmart_us_10132",
+      "platform": "popmart",
+      "title": "KUBO Colors of My Own Series - Vinyl Plush Pendant Blind Box",
+      "url": "https://www.popmart.com/us/products/10132/KUBO-Colors-of-My-Own-Series---Vinyl-Plush-Pendant-Blind-Box",
+      "image_url": "https://prod-global-biz.popmart.com/globalAdmin/1796980085359_8b9c66a2e9b815baaffa696d110f441b.jpg",
+      "variants": [
+        {
+          "id": "13536",
+          "title": "POP MART",
+          "price": 26.99,
+          "currency": "USD",
+          "available": true,
+          "sku": ""
+        }
+      ],
+      "tags": [
+        "new",
+        "pop_mart"
+      ],
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": "popmart_us_10076",
+      "platform": "popmart",
+      "title": "Zsiga The Dangerous Friend 1/8 Action Figure",
+      "url": "https://www.popmart.com/us/products/10076/Zsiga-The-Dangerous-Friend-1-8-Action-Figure",
+      "image_url": "https://prod-global-biz.popmart.com/globalAdmin/1796976248855_6c22f133bce91b1db8b2251432cbbfb0.jpg",
+      "variants": [
+        {
+          "id": "13459",
+          "title": "POP MART",
+          "price": 79.99,
+          "currency": "USD",
+          "available": true,
+          "sku": ""
+        }
+      ],
+      "tags": [
+        "new",
+        "pop_mart"
+      ],
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": "popmart_us_10069",
+      "platform": "popmart",
+      "title": "CRYBABY Everything \"Whale\" Be OK Figurine",
+      "url": "https://www.popmart.com/us/products/10069/CRYBABY-Everything-\"Whale\"-Be-OK-Figurine",
+      "image_url": "https://prod-global-biz.popmart.com/globalAdmin/1796980373410_a880fb632afa56b7d988b2f437a2d028.jpg",
+      "variants": [
+        {
+          "id": "13447",
+          "title": "POP MART",
+          "price": 79.99,
+          "currency": "USD",
+          "available": true,
+          "sku": ""
+        }
+      ],
+      "tags": [
+        "new",
+        "pop_mart"
+      ],
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": "popmart_us_10071",
+      "platform": "popmart",
+      "title": "EXO Fluffy Universe Series Earphone Bag",
+      "url": "https://www.popmart.com/us/products/10071/EXO-Fluffy-Universe-Series-Earphone-Bag",
+      "image_url": "https://prod-global-biz.popmart.com/globalAdmin/1796979131652_fe5370ce6adeaca019ff35277ccc0a78.jpg",
+      "variants": [
+        {
+          "id": "13450",
+          "title": "POP MART",
+          "price": 21.99,
+          "currency": "USD",
+          "available": false,
+          "sku": ""
+        },
+        {
+          "id": "13451",
+          "title": "POP MART",
+          "price": 109.95,
+          "currency": "USD",
+          "available": false,
+          "sku": ""
+        }
+      ],
+      "tags": [
+        "new",
+        "pop_mart"
+      ],
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": "popmart_us_10131",
+      "platform": "popmart",
+      "title": "EXO Fluffy Universe Series Earphone Bag",
+      "url": "https://www.popmart.com/us/products/10131/EXO-Fluffy-Universe-Series-Earphone-Bag",
+      "image_url": "https://prod-global-biz.popmart.com/globalAdmin/1796979131652_fe5370ce6adeaca019ff35277ccc0a78.jpg",
+      "variants": [
+        {
+          "id": "13535",
+          "title": "POP MART",
+          "price": 21.99,
+          "currency": "USD",
+          "available": false,
+          "sku": ""
+        }
+      ],
+      "tags": [
+        "new",
+        "pop_mart"
+      ],
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": "popmart_us_10075",
+      "platform": "popmart",
+      "title": "SKULLPANDA Castle Reverie Series Blocks",
+      "url": "https://www.popmart.com/us/products/10075/SKULLPANDA-Castle-Reverie-Series-Blocks",
+      "image_url": "https://prod-global-biz.popmart.com/globalAdmin/1797317332892_52fb0336b387e252326d08498ce0b774.jpg",
+      "variants": [
+        {
+          "id": "13457",
+          "title": "POP MART",
+          "price": 36.99,
+          "currency": "USD",
+          "available": false,
+          "sku": ""
+        },
+        {
+          "id": "13458",
+          "title": "POP MART",
+          "price": 49.99,
+          "currency": "USD",
+          "available": false,
+          "sku": ""
+        },
+        {
+          "id": "13456",
+          "title": "POP MART",
+          "price": 129.99,
+          "currency": "USD",
+          "available": false,
+          "sku": ""
+        }
+      ],
+      "tags": [
+        "new",
+        "pop_mart"
+      ],
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": "popmart_us_10070",
+      "platform": "popmart",
+      "title": "EXO Fluffy Universe Series Hand Towel",
+      "url": "https://www.popmart.com/us/products/10070/EXO-Fluffy-Universe-Series-Hand-Towel",
+      "image_url": "https://prod-global-biz.popmart.com/globalAdmin/1796978903577_3f952b2b81010bcc8aae54c17dd6d59e.jpg",
+      "variants": [
+        {
+          "id": "13448",
+          "title": "POP MART",
+          "price": 15.99,
+          "currency": "USD",
+          "available": false,
+          "sku": ""
+        },
+        {
+          "id": "13449",
+          "title": "POP MART",
+          "price": 79.95,
+          "currency": "USD",
+          "available": false,
+          "sku": ""
+        }
+      ],
+      "tags": [
+        "new",
+        "pop_mart"
+      ],
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": "popmart_us_10130",
+      "platform": "popmart",
+      "title": "EXO Fluffy Universe Series Hand Towel",
+      "url": "https://www.popmart.com/us/products/10130/EXO-Fluffy-Universe-Series-Hand-Towel",
+      "image_url": "https://prod-global-biz.popmart.com/globalAdmin/1796978903577_3f952b2b81010bcc8aae54c17dd6d59e.jpg",
+      "variants": [
+        {
+          "id": "13534",
+          "title": "POP MART",
+          "price": 15.99,
+          "currency": "USD",
+          "available": true,
+          "sku": ""
+        }
+      ],
+      "tags": [
+        "new",
+        "pop_mart"
+      ],
+      "created_at": null,
+      "updated_at": null
+    },
+    {
       "id": "popmart_us_10061",
       "platform": "popmart",
       "title": "MOLLY MEANT TO BE Series - Vinyl Plush Pendant Blind Box",
@@ -3880,7 +4258,7 @@
           "title": "POP MART",
           "price": 39.99,
           "currency": "USD",
-          "available": false,
+          "available": true,
           "sku": ""
         }
       ],
@@ -3903,7 +4281,7 @@
           "title": "POP MART",
           "price": 19.99,
           "currency": "USD",
-          "available": false,
+          "available": true,
           "sku": ""
         },
         {
@@ -5787,7 +6165,7 @@
           "title": "POP MART",
           "price": 4.99,
           "currency": "USD",
-          "available": false,
+          "available": true,
           "sku": ""
         },
         {
@@ -5795,7 +6173,7 @@
           "title": "POP MART",
           "price": 59.88,
           "currency": "USD",
-          "available": false,
+          "available": true,
           "sku": ""
         }
       ],
@@ -6180,7 +6558,7 @@
           "title": "POP MART",
           "price": 49.99,
           "currency": "USD",
-          "available": false,
+          "available": true,
           "sku": ""
         },
         {
@@ -6212,7 +6590,7 @@
           "title": "POP MART",
           "price": 49.99,
           "currency": "USD",
-          "available": false,
+          "available": true,
           "sku": ""
         },
         {
@@ -6582,7 +6960,7 @@
           "title": "POP MART",
           "price": 239.88,
           "currency": "USD",
-          "available": false,
+          "available": true,
           "sku": ""
         }
       ],
@@ -6859,7 +7237,7 @@
           "title": "POP MART",
           "price": 79.99,
           "currency": "USD",
-          "available": false,
+          "available": true,
           "sku": ""
         }
       ],
