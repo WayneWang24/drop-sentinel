@@ -1,6 +1,6 @@
 {
   "platform": "popmart",
-  "timestamp": "2026-12-18T04:25:36.890321Z",
+  "timestamp": "2026-12-18T10:41:25.116302Z",
   "products": [
     {
       "id": "popmart_us_2064",
@@ -2696,7 +2696,7 @@
       "platform": "popmart",
       "title": "Zsiga Little Attitude Series - Plush Doll Pendant",
       "url": "https://www.popmart.com/us/products/10077/Zsiga-Little-Attitude-Series---Plush-Doll-Pendant",
-      "image_url": "https://prod-global-biz.popmart.com/globalAdmin/1797406707910_5013041d918ac1e6959ab552d71b687e.jpg",
+      "image_url": "https://prod-global-biz.popmart.com/globalAdmin/1797577223055_dfa5f8f4fa596bcb51083b9a7b43c9b2.jpg",
       "variants": [
         {
           "id": "13460",
@@ -2727,7 +2727,7 @@
       "platform": "popmart",
       "title": "Zsiga Little Attitude Series - Plush Doll Pendant",
       "url": "https://www.popmart.com/us/products/10133/Zsiga-Little-Attitude-Series---Plush-Doll-Pendant",
-      "image_url": "https://prod-global-biz.popmart.com/globalAdmin/1797406707910_5013041d918ac1e6959ab552d71b687e.jpg",
+      "image_url": "https://prod-global-biz.popmart.com/globalAdmin/1797577223055_dfa5f8f4fa596bcb51083b9a7b43c9b2.jpg",
       "variants": [
         {
           "id": "13537",
@@ -2750,7 +2750,7 @@
       "platform": "popmart",
       "title": "KUBO Colors of My Own Series - Vinyl Plush Pendant Blind Box",
       "url": "https://www.popmart.com/us/products/10073/KUBO-Colors-of-My-Own-Series---Vinyl-Plush-Pendant-Blind-Box",
-      "image_url": "https://prod-global-biz.popmart.com/globalAdmin/1796980085359_8b9c66a2e9b815baaffa696d110f441b.jpg",
+      "image_url": "https://prod-global-biz.popmart.com/globalAdmin/1797577146458_3c10d21483ba9e72b6c91dfbf9ecea75.jpg",
       "variants": [
         {
           "id": "13453",
@@ -2781,7 +2781,7 @@
       "platform": "popmart",
       "title": "KUBO Colors of My Own Series - Vinyl Plush Pendant Blind Box",
       "url": "https://www.popmart.com/us/products/10132/KUBO-Colors-of-My-Own-Series---Vinyl-Plush-Pendant-Blind-Box",
-      "image_url": "https://prod-global-biz.popmart.com/globalAdmin/1796980085359_8b9c66a2e9b815baaffa696d110f441b.jpg",
+      "image_url": "https://prod-global-biz.popmart.com/globalAdmin/1797577146458_3c10d21483ba9e72b6c91dfbf9ecea75.jpg",
       "variants": [
         {
           "id": "13536",
@@ -2981,7 +2981,7 @@
           "title": "POP MART",
           "price": 15.99,
           "currency": "USD",
-          "available": true,
+          "available": false,
           "sku": ""
         }
       ],
@@ -3673,7 +3673,7 @@
           "title": "POP MART",
           "price": 0.0,
           "currency": "USD",
-          "available": false,
+          "available": true,
           "sku": ""
         }
       ],
@@ -4281,7 +4281,7 @@
           "title": "POP MART",
           "price": 19.99,
           "currency": "USD",
-          "available": true,
+          "available": false,
           "sku": ""
         },
         {
@@ -6173,7 +6173,7 @@
           "title": "POP MART",
           "price": 59.88,
           "currency": "USD",
-          "available": true,
+          "available": false,
           "sku": ""
         }
       ],
@@ -6960,7 +6960,7 @@
           "title": "POP MART",
           "price": 239.88,
           "currency": "USD",
-          "available": true,
+          "available": false,
           "sku": ""
         }
       ],
@@ -7237,7 +7237,7 @@
           "title": "POP MART",
           "price": 79.99,
           "currency": "USD",
-          "available": true,
+          "available": false,
           "sku": ""
         }
       ],
