@@ -1,6 +1,6 @@
 {
   "platform": "popmart",
-  "timestamp": "2026-12-18T16:29:40.143985Z",
+  "timestamp": "2026-12-18T20:43:31.454483Z",
   "products": [
     {
       "id": "popmart_us_2064",
@@ -972,7 +972,7 @@
           "title": "THE MONSTERS",
           "price": 26.99,
           "currency": "USD",
-          "available": true,
+          "available": false,
           "sku": ""
         },
         {
@@ -2434,7 +2434,7 @@
           "title": "Nyota",
           "price": 19.99,
           "currency": "USD",
-          "available": true,
+          "available": false,
           "sku": ""
         },
         {
@@ -4312,7 +4312,7 @@
           "title": "POP MART",
           "price": 19.99,
           "currency": "USD",
-          "available": true,
+          "available": false,
           "sku": ""
         }
       ],
@@ -6165,7 +6165,7 @@
           "title": "POP MART",
           "price": 4.99,
           "currency": "USD",
-          "available": true,
+          "available": false,
           "sku": ""
         },
         {
@@ -6558,7 +6558,7 @@
           "title": "POP MART",
           "price": 49.99,
           "currency": "USD",
-          "available": true,
+          "available": false,
           "sku": ""
         },
         {
@@ -6590,7 +6590,7 @@
           "title": "POP MART",
           "price": 49.99,
           "currency": "USD",
-          "available": true,
+          "available": false,
           "sku": ""
         },
         {
@@ -7599,7 +7599,7 @@
           "title": "POP MART",
           "price": 15.99,
           "currency": "USD",
-          "available": true,
+          "available": false,
           "sku": ""
         },
         {
