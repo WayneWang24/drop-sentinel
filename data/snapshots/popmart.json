@@ -1,6 +1,6 @@
 {
   "platform": "popmart",
-  "timestamp": "2026-12-20T00:16:07.676163Z",
+  "timestamp": "2026-12-20T05:26:07.347929Z",
   "products": [
     {
       "id": "popmart_us_2064",
@@ -2013,7 +2013,7 @@
           "title": "DUCKOO",
           "price": 19.99,
           "currency": "USD",
-          "available": true,
+          "available": false,
           "sku": ""
         },
         {
@@ -2522,7 +2522,7 @@
           "title": "POP MART",
           "price": 17.99,
           "currency": "USD",
-          "available": true,
+          "available": false,
           "sku": ""
         },
         {
