@@ -1,6 +1,6 @@
 {
   "platform": "popmart",
-  "timestamp": "2026-12-21T01:41:27.366236Z",
+  "timestamp": "2026-12-21T07:53:29.330679Z",
   "products": [
     {
       "id": "popmart_us_2064",
@@ -350,7 +350,7 @@
           "title": "WHY SO SERIOUS",
           "price": 36.99,
           "currency": "USD",
-          "available": false,
+          "available": true,
           "sku": ""
         },
         {
@@ -2434,7 +2434,7 @@
           "title": "Nyota",
           "price": 19.99,
           "currency": "USD",
-          "available": false,
+          "available": true,
           "sku": ""
         },
         {
@@ -5603,7 +5603,7 @@
           "title": "POP MART",
           "price": 59.99,
           "currency": "USD",
-          "available": true,
+          "available": false,
           "sku": ""
         },
         {
@@ -5635,7 +5635,7 @@
           "title": "POP MART",
           "price": 59.99,
           "currency": "USD",
-          "available": true,
+          "available": false,
           "sku": ""
         },
         {
@@ -7599,7 +7599,7 @@
           "title": "POP MART",
           "price": 15.99,
           "currency": "USD",
-          "available": false,
+          "available": true,
           "sku": ""
         },
         {
