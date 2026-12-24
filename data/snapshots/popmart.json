@@ -1,6 +1,6 @@
 {
   "platform": "popmart",
-  "timestamp": "2026-12-23T22:10:52.627383Z",
+  "timestamp": "2026-12-24T02:33:03.833184Z",
   "products": [
     {
       "id": "popmart_us_2064",
@@ -96,7 +96,7 @@
           "title": "Disney",
           "price": 27.99,
           "currency": "USD",
-          "available": false,
+          "available": true,
           "sku": ""
         }
       ],
@@ -2658,6 +2658,476 @@
         }
       ],
       "tags": [
+        "pop_mart"
+      ],
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": "popmart_us_10080",
+      "platform": "popmart",
+      "title": "Mini DUCKOO Better Together Series Plush Pendant",
+      "url": "https://www.popmart.com/us/products/10080/Mini-DUCKOO-Better-Together-Series-Plush-Pendant",
+      "image_url": "https://prod-global-biz.popmart.com/globalAdmin/1797581106848_7447ec3d05edd70b1f298ca650ed05af.jpg",
+      "variants": [
+        {
+          "id": "13465",
+          "title": "POP MART",
+          "price": 21.99,
+          "currency": "USD",
+          "available": true,
+          "sku": ""
+        },
+        {
+          "id": "13466",
+          "title": "POP MART",
+          "price": 131.94,
+          "currency": "USD",
+          "available": true,
+          "sku": ""
+        }
+      ],
+      "tags": [
+        "new",
+        "pop_mart"
+      ],
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": "popmart_us_10330",
+      "platform": "popmart",
+      "title": "Mini DUCKOO Better Together Series Plush Pendant",
+      "url": "https://www.popmart.com/us/products/10330/Mini-DUCKOO-Better-Together-Series-Plush-Pendant",
+      "image_url": "https://prod-global-biz.popmart.com/globalAdmin/1797581106848_7447ec3d05edd70b1f298ca650ed05af.jpg",
+      "variants": [
+        {
+          "id": "13752",
+          "title": "POP MART",
+          "price": 21.99,
+          "currency": "USD",
+          "available": true,
+          "sku": ""
+        }
+      ],
+      "tags": [
+        "new",
+        "pop_mart"
+      ],
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": "popmart_us_10112",
+      "platform": "popmart",
+      "title": "Niffler's Treasure Trove Series Plush Pendant",
+      "url": "https://www.popmart.com/us/products/10112/Niffler's-Treasure-Trove-Series-Plush-Pendant",
+      "image_url": "https://prod-global-biz.popmart.com/globalAdmin/1797585884600_86934bf4d9cdf0e4bc180b89d0bfb476.jpg",
+      "variants": [
+        {
+          "id": "13506",
+          "title": "POP MART",
+          "price": 19.99,
+          "currency": "USD",
+          "available": true,
+          "sku": ""
+        },
+        {
+          "id": "13507",
+          "title": "POP MART",
+          "price": 119.94,
+          "currency": "USD",
+          "available": true,
+          "sku": ""
+        }
+      ],
+      "tags": [
+        "new",
+        "pop_mart"
+      ],
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": "popmart_us_10337",
+      "platform": "popmart",
+      "title": "Niffler's Treasure Trove Series Plush Pendant",
+      "url": "https://www.popmart.com/us/products/10337/Niffler's-Treasure-Trove-Series-Plush-Pendant",
+      "image_url": "https://prod-global-biz.popmart.com/globalAdmin/1797585884600_86934bf4d9cdf0e4bc180b89d0bfb476.jpg",
+      "variants": [
+        {
+          "id": "13759",
+          "title": "POP MART",
+          "price": 19.99,
+          "currency": "USD",
+          "available": true,
+          "sku": ""
+        }
+      ],
+      "tags": [
+        "new",
+        "pop_mart"
+      ],
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": "popmart_us_10109",
+      "platform": "popmart",
+      "title": "Bikini Bottom Buddies-Whimsical Plush Series 3",
+      "url": "https://www.popmart.com/us/products/10109/Bikini-Bottom-Buddies-Whimsical-Plush-Series-3",
+      "image_url": "https://prod-global-biz.popmart.com/globalAdmin/1797584211844_439854201cbcf9b727086a0a54e389be.jpg",
+      "variants": [
+        {
+          "id": "13500",
+          "title": "POP MART",
+          "price": 19.99,
+          "currency": "USD",
+          "available": true,
+          "sku": ""
+        },
+        {
+          "id": "13501",
+          "title": "POP MART",
+          "price": 159.92,
+          "currency": "USD",
+          "available": true,
+          "sku": ""
+        }
+      ],
+      "tags": [
+        "new",
+        "pop_mart"
+      ],
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": "popmart_us_10334",
+      "platform": "popmart",
+      "title": "Bikini Bottom Buddies-Whimsical Plush Series 3",
+      "url": "https://www.popmart.com/us/products/10334/Bikini-Bottom-Buddies-Whimsical-Plush-Series-3",
+      "image_url": "https://prod-global-biz.popmart.com/globalAdmin/1797584211844_439854201cbcf9b727086a0a54e389be.jpg",
+      "variants": [
+        {
+          "id": "13756",
+          "title": "POP MART",
+          "price": 19.99,
+          "currency": "USD",
+          "available": true,
+          "sku": ""
+        }
+      ],
+      "tags": [
+        "new",
+        "pop_mart"
+      ],
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": "popmart_us_10108",
+      "platform": "popmart",
+      "title": "Nyota Like a Cat Series Figures",
+      "url": "https://www.popmart.com/us/products/10108/Nyota-Like-a-Cat-Series-Figures",
+      "image_url": "https://prod-global-biz.popmart.com/globalAdmin/1797585238437_f79b401ae3135cac36dacd55857a58d4.jpg",
+      "variants": [
+        {
+          "id": "13498",
+          "title": "POP MART",
+          "price": 19.99,
+          "currency": "USD",
+          "available": true,
+          "sku": ""
+        },
+        {
+          "id": "13499",
+          "title": "POP MART",
+          "price": 239.88,
+          "currency": "USD",
+          "available": true,
+          "sku": ""
+        }
+      ],
+      "tags": [
+        "new",
+        "pop_mart"
+      ],
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": "popmart_us_10333",
+      "platform": "popmart",
+      "title": "Nyota Like a Cat Series Figures",
+      "url": "https://www.popmart.com/us/products/10333/Nyota-Like-a-Cat-Series-Figures",
+      "image_url": "https://prod-global-biz.popmart.com/globalAdmin/1797585238437_f79b401ae3135cac36dacd55857a58d4.jpg",
+      "variants": [
+        {
+          "id": "13755",
+          "title": "POP MART",
+          "price": 19.99,
+          "currency": "USD",
+          "available": true,
+          "sku": ""
+        }
+      ],
+      "tags": [
+        "new",
+        "pop_mart"
+      ],
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": "popmart_us_10106",
+      "platform": "popmart",
+      "title": "Nyota Like a Cat Series - Soft-Face Plush Pendant",
+      "url": "https://www.popmart.com/us/products/10106/Nyota-Like-a-Cat-Series---Soft-Face-Plush-Pendant",
+      "image_url": "https://prod-global-biz.popmart.com/globalAdmin/1797583096925_dac889f05b970c4dee793800ea9cd289.jpg",
+      "variants": [
+        {
+          "id": "13495",
+          "title": "POP MART",
+          "price": 21.99,
+          "currency": "USD",
+          "available": true,
+          "sku": ""
+        },
+        {
+          "id": "13496",
+          "title": "POP MART",
+          "price": 87.96,
+          "currency": "USD",
+          "available": true,
+          "sku": ""
+        }
+      ],
+      "tags": [
+        "new",
+        "pop_mart"
+      ],
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": "popmart_us_10332",
+      "platform": "popmart",
+      "title": "Nyota Like a Cat Series - Soft-Face Plush Pendant",
+      "url": "https://www.popmart.com/us/products/10332/Nyota-Like-a-Cat-Series---Soft-Face-Plush-Pendant",
+      "image_url": "https://prod-global-biz.popmart.com/globalAdmin/1797583096925_dac889f05b970c4dee793800ea9cd289.jpg",
+      "variants": [
+        {
+          "id": "13754",
+          "title": "POP MART",
+          "price": 21.99,
+          "currency": "USD",
+          "available": true,
+          "sku": ""
+        }
+      ],
+      "tags": [
+        "new",
+        "pop_mart"
+      ],
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": "popmart_us_10105",
+      "platform": "popmart",
+      "title": "Nyota Like a Cat Series - Soft-Face Plush Doll - Settle Slow",
+      "url": "https://www.popmart.com/us/products/10105/Nyota-Like-a-Cat-Series---Soft-Face-Plush-Doll---Settle-Slow",
+      "image_url": "https://prod-global-biz.popmart.com/globalAdmin/1797580524476_83db1c76d6ab728def6571b27cd7154e.jpg",
+      "variants": [
+        {
+          "id": "13494",
+          "title": "POP MART",
+          "price": 36.99,
+          "currency": "USD",
+          "available": true,
+          "sku": ""
+        }
+      ],
+      "tags": [
+        "new",
+        "pop_mart"
+      ],
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": "popmart_us_10081",
+      "platform": "popmart",
+      "title": "Nyota Like a Cat Series - Long Lanyard",
+      "url": "https://www.popmart.com/us/products/10081/Nyota-Like-a-Cat-Series---Long-Lanyard",
+      "image_url": "https://prod-global-biz.popmart.com/globalAdmin/1797580038746_4ebd62a49b08c3e4719288382c4376d0.jpg",
+      "variants": [
+        {
+          "id": "13467",
+          "title": "POP MART",
+          "price": 21.99,
+          "currency": "USD",
+          "available": true,
+          "sku": ""
+        },
+        {
+          "id": "13468",
+          "title": "POP MART",
+          "price": 131.94,
+          "currency": "USD",
+          "available": true,
+          "sku": ""
+        }
+      ],
+      "tags": [
+        "new",
+        "pop_mart"
+      ],
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": "popmart_us_10331",
+      "platform": "popmart",
+      "title": "Nyota Like a Cat Series - Long Lanyard",
+      "url": "https://www.popmart.com/us/products/10331/Nyota-Like-a-Cat-Series---Long-Lanyard",
+      "image_url": "https://prod-global-biz.popmart.com/globalAdmin/1797580038746_4ebd62a49b08c3e4719288382c4376d0.jpg",
+      "variants": [
+        {
+          "id": "13753",
+          "title": "POP MART",
+          "price": 21.99,
+          "currency": "USD",
+          "available": true,
+          "sku": ""
+        }
+      ],
+      "tags": [
+        "new",
+        "pop_mart"
+      ],
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": "popmart_us_10079",
+      "platform": "popmart",
+      "title": "CRYBABY - Flying Eagle Vinyl Plush Blister Pack",
+      "url": "https://www.popmart.com/us/products/10079/CRYBABY---Flying-Eagle-Vinyl-Plush-Blister-Pack",
+      "image_url": "https://prod-global-biz.popmart.com/globalAdmin/1797579011828_018b3b4305c2e303f964ea640cd7769f.jpg",
+      "variants": [
+        {
+          "id": "13464",
+          "title": "POP MART",
+          "price": 36.99,
+          "currency": "USD",
+          "available": true,
+          "sku": ""
+        }
+      ],
+      "tags": [
+        "new",
+        "pop_mart"
+      ],
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": "popmart_us_10107",
+      "platform": "popmart",
+      "title": "Nyota Like a Cat Series - Fragrance Spray - Pick a Petal",
+      "url": "https://www.popmart.com/us/products/10107/Nyota-Like-a-Cat-Series---Fragrance-Spray---Pick-a-Petal",
+      "image_url": "https://prod-global-biz.popmart.com/globalAdmin/1797579811566_4148d925aa0e045d9575ac5797bc9975.jpg",
+      "variants": [
+        {
+          "id": "13497",
+          "title": "POP MART",
+          "price": 27.99,
+          "currency": "USD",
+          "available": true,
+          "sku": ""
+        }
+      ],
+      "tags": [
+        "new",
+        "pop_mart"
+      ],
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": "popmart_us_10104",
+      "platform": "popmart",
+      "title": "Nyota Like a Cat Series - Earphone Case - Tender Catch",
+      "url": "https://www.popmart.com/us/products/10104/Nyota-Like-a-Cat-Series---Earphone-Case---Tender-Catch",
+      "image_url": "https://prod-global-biz.popmart.com/globalAdmin/1797579524433_c3a7d45f5937a3e4bf9ba23cef127b9e.jpg",
+      "variants": [
+        {
+          "id": "13493",
+          "title": "POP MART",
+          "price": 21.99,
+          "currency": "USD",
+          "available": true,
+          "sku": ""
+        }
+      ],
+      "tags": [
+        "new",
+        "pop_mart"
+      ],
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": "popmart_us_10110",
+      "platform": "popmart",
+      "title": "Sonic the Hedgehog Collection Series Plush Doll Pendant",
+      "url": "https://www.popmart.com/us/products/10110/Sonic-the-Hedgehog-Collection-Series-Plush-Doll-Pendant",
+      "image_url": "https://prod-global-biz.popmart.com/globalAdmin/1797584864841_ebc821b745ef63499e101ba89b0bccd9.jpg",
+      "variants": [
+        {
+          "id": "13502",
+          "title": "POP MART",
+          "price": 29.99,
+          "currency": "USD",
+          "available": false,
+          "sku": ""
+        },
+        {
+          "id": "13503",
+          "title": "POP MART",
+          "price": 179.94,
+          "currency": "USD",
+          "available": false,
+          "sku": ""
+        }
+      ],
+      "tags": [
+        "new",
+        "pop_mart"
+      ],
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": "popmart_us_10335",
+      "platform": "popmart",
+      "title": "Sonic the Hedgehog Collection Series Plush Doll Pendant",
+      "url": "https://www.popmart.com/us/products/10335/Sonic-the-Hedgehog-Collection-Series-Plush-Doll-Pendant",
+      "image_url": "https://prod-global-biz.popmart.com/globalAdmin/1797584864841_ebc821b745ef63499e101ba89b0bccd9.jpg",
+      "variants": [
+        {
+          "id": "13757",
+          "title": "POP MART",
+          "price": 29.99,
+          "currency": "USD",
+          "available": true,
+          "sku": ""
+        }
+      ],
+      "tags": [
+        "new",
         "pop_mart"
       ],
       "created_at": null,
@@ -7347,7 +7817,7 @@
           "title": "POP MART",
           "price": 19.99,
           "currency": "USD",
-          "available": true,
+          "available": false,
           "sku": ""
         },
         {
