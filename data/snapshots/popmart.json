@@ -1,6 +1,6 @@
 {
   "platform": "popmart",
-  "timestamp": "2026-12-24T02:33:03.833184Z",
+  "timestamp": "2026-12-24T09:20:33.468324Z",
   "products": [
     {
       "id": "popmart_us_2064",
@@ -74,7 +74,7 @@
           "title": "Teletubbies ",
           "price": 19.99,
           "currency": "USD",
-          "available": true,
+          "available": false,
           "sku": ""
         }
       ],
@@ -96,7 +96,7 @@
           "title": "Disney",
           "price": 27.99,
           "currency": "USD",
-          "available": true,
+          "available": false,
           "sku": ""
         }
       ],
@@ -1002,7 +1002,7 @@
           "title": "THE MONSTERS",
           "price": 26.99,
           "currency": "USD",
-          "available": true,
+          "available": false,
           "sku": ""
         }
       ],
@@ -1024,7 +1024,7 @@
           "title": "THE MONSTERS",
           "price": 26.99,
           "currency": "USD",
-          "available": true,
+          "available": false,
           "sku": ""
         }
       ],
@@ -1552,7 +1552,7 @@
           "title": "POP MART",
           "price": 26.99,
           "currency": "USD",
-          "available": true,
+          "available": false,
           "sku": ""
         },
         {
@@ -1560,7 +1560,7 @@
           "title": "POP MART",
           "price": 161.94,
           "currency": "USD",
-          "available": true,
+          "available": false,
           "sku": ""
         }
       ],
@@ -2664,6 +2664,60 @@
       "updated_at": null
     },
     {
+      "id": "popmart_us_10108",
+      "platform": "popmart",
+      "title": "Nyota Like a Cat Series Figures",
+      "url": "https://www.popmart.com/us/products/10108/Nyota-Like-a-Cat-Series-Figures",
+      "image_url": "https://prod-global-biz.popmart.com/globalAdmin/1797585238437_f79b401ae3135cac36dacd55857a58d4.jpg",
+      "variants": [
+        {
+          "id": "13498",
+          "title": "POP MART",
+          "price": 19.99,
+          "currency": "USD",
+          "available": true,
+          "sku": ""
+        },
+        {
+          "id": "13499",
+          "title": "POP MART",
+          "price": 239.88,
+          "currency": "USD",
+          "available": true,
+          "sku": ""
+        }
+      ],
+      "tags": [
+        "new",
+        "pop_mart"
+      ],
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": "popmart_us_10333",
+      "platform": "popmart",
+      "title": "Nyota Like a Cat Series Figures",
+      "url": "https://www.popmart.com/us/products/10333/Nyota-Like-a-Cat-Series-Figures",
+      "image_url": "https://prod-global-biz.popmart.com/globalAdmin/1797585238437_f79b401ae3135cac36dacd55857a58d4.jpg",
+      "variants": [
+        {
+          "id": "13755",
+          "title": "POP MART",
+          "price": 19.99,
+          "currency": "USD",
+          "available": false,
+          "sku": ""
+        }
+      ],
+      "tags": [
+        "new",
+        "pop_mart"
+      ],
+      "created_at": null,
+      "updated_at": null
+    },
+    {
       "id": "popmart_us_10080",
       "platform": "popmart",
       "title": "Mini DUCKOO Better Together Series Plush Pendant",
@@ -2706,61 +2760,7 @@
           "title": "POP MART",
           "price": 21.99,
           "currency": "USD",
-          "available": true,
-          "sku": ""
-        }
-      ],
-      "tags": [
-        "new",
-        "pop_mart"
-      ],
-      "created_at": null,
-      "updated_at": null
-    },
-    {
-      "id": "popmart_us_10112",
-      "platform": "popmart",
-      "title": "Niffler's Treasure Trove Series Plush Pendant",
-      "url": "https://www.popmart.com/us/products/10112/Niffler's-Treasure-Trove-Series-Plush-Pendant",
-      "image_url": "https://prod-global-biz.popmart.com/globalAdmin/1797585884600_86934bf4d9cdf0e4bc180b89d0bfb476.jpg",
-      "variants": [
-        {
-          "id": "13506",
-          "title": "POP MART",
-          "price": 19.99,
-          "currency": "USD",
-          "available": true,
-          "sku": ""
-        },
-        {
-          "id": "13507",
-          "title": "POP MART",
-          "price": 119.94,
-          "currency": "USD",
-          "available": true,
-          "sku": ""
-        }
-      ],
-      "tags": [
-        "new",
-        "pop_mart"
-      ],
-      "created_at": null,
-      "updated_at": null
-    },
-    {
-      "id": "popmart_us_10337",
-      "platform": "popmart",
-      "title": "Niffler's Treasure Trove Series Plush Pendant",
-      "url": "https://www.popmart.com/us/products/10337/Niffler's-Treasure-Trove-Series-Plush-Pendant",
-      "image_url": "https://prod-global-biz.popmart.com/globalAdmin/1797585884600_86934bf4d9cdf0e4bc180b89d0bfb476.jpg",
-      "variants": [
-        {
-          "id": "13759",
-          "title": "POP MART",
-          "price": 19.99,
-          "currency": "USD",
-          "available": true,
+          "available": false,
           "sku": ""
         }
       ],
@@ -2814,7 +2814,7 @@
           "title": "POP MART",
           "price": 19.99,
           "currency": "USD",
-          "available": true,
+          "available": false,
           "sku": ""
         }
       ],
@@ -2826,26 +2826,26 @@
       "updated_at": null
     },
     {
-      "id": "popmart_us_10108",
+      "id": "popmart_us_10112",
       "platform": "popmart",
-      "title": "Nyota Like a Cat Series Figures",
-      "url": "https://www.popmart.com/us/products/10108/Nyota-Like-a-Cat-Series-Figures",
-      "image_url": "https://prod-global-biz.popmart.com/globalAdmin/1797585238437_f79b401ae3135cac36dacd55857a58d4.jpg",
+      "title": "Niffler's Treasure Trove Series Plush Pendant",
+      "url": "https://www.popmart.com/us/products/10112/Niffler's-Treasure-Trove-Series-Plush-Pendant",
+      "image_url": "https://prod-global-biz.popmart.com/globalAdmin/1797585884600_86934bf4d9cdf0e4bc180b89d0bfb476.jpg",
       "variants": [
         {
-          "id": "13498",
+          "id": "13506",
           "title": "POP MART",
           "price": 19.99,
           "currency": "USD",
-          "available": true,
+          "available": false,
           "sku": ""
         },
         {
-          "id": "13499",
+          "id": "13507",
           "title": "POP MART",
-          "price": 239.88,
+          "price": 119.94,
           "currency": "USD",
-          "available": true,
+          "available": false,
           "sku": ""
         }
       ],
@@ -2857,16 +2857,39 @@
       "updated_at": null
     },
     {
-      "id": "popmart_us_10333",
+      "id": "popmart_us_10337",
       "platform": "popmart",
-      "title": "Nyota Like a Cat Series Figures",
-      "url": "https://www.popmart.com/us/products/10333/Nyota-Like-a-Cat-Series-Figures",
-      "image_url": "https://prod-global-biz.popmart.com/globalAdmin/1797585238437_f79b401ae3135cac36dacd55857a58d4.jpg",
+      "title": "Niffler's Treasure Trove Series Plush Pendant",
+      "url": "https://www.popmart.com/us/products/10337/Niffler's-Treasure-Trove-Series-Plush-Pendant",
+      "image_url": "https://prod-global-biz.popmart.com/globalAdmin/1797585884600_86934bf4d9cdf0e4bc180b89d0bfb476.jpg",
       "variants": [
         {
-          "id": "13755",
+          "id": "13759",
           "title": "POP MART",
           "price": 19.99,
+          "currency": "USD",
+          "available": false,
+          "sku": ""
+        }
+      ],
+      "tags": [
+        "new",
+        "pop_mart"
+      ],
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": "popmart_us_10079",
+      "platform": "popmart",
+      "title": "CRYBABY - Flying Eagle Vinyl Plush Blister Pack",
+      "url": "https://www.popmart.com/us/products/10079/CRYBABY---Flying-Eagle-Vinyl-Plush-Blister-Pack",
+      "image_url": "https://prod-global-biz.popmart.com/globalAdmin/1797579011828_018b3b4305c2e303f964ea640cd7769f.jpg",
+      "variants": [
+        {
+          "id": "13464",
+          "title": "POP MART",
+          "price": 36.99,
           "currency": "USD",
           "available": true,
           "sku": ""
@@ -2891,7 +2914,7 @@
           "title": "POP MART",
           "price": 21.99,
           "currency": "USD",
-          "available": true,
+          "available": false,
           "sku": ""
         },
         {
@@ -2899,7 +2922,7 @@
           "title": "POP MART",
           "price": 87.96,
           "currency": "USD",
-          "available": true,
+          "available": false,
           "sku": ""
         }
       ],
@@ -2922,7 +2945,7 @@
           "title": "POP MART",
           "price": 21.99,
           "currency": "USD",
-          "available": true,
+          "available": false,
           "sku": ""
         }
       ],
@@ -2999,30 +3022,7 @@
           "title": "POP MART",
           "price": 21.99,
           "currency": "USD",
-          "available": true,
-          "sku": ""
-        }
-      ],
-      "tags": [
-        "new",
-        "pop_mart"
-      ],
-      "created_at": null,
-      "updated_at": null
-    },
-    {
-      "id": "popmart_us_10079",
-      "platform": "popmart",
-      "title": "CRYBABY - Flying Eagle Vinyl Plush Blister Pack",
-      "url": "https://www.popmart.com/us/products/10079/CRYBABY---Flying-Eagle-Vinyl-Plush-Blister-Pack",
-      "image_url": "https://prod-global-biz.popmart.com/globalAdmin/1797579011828_018b3b4305c2e303f964ea640cd7769f.jpg",
-      "variants": [
-        {
-          "id": "13464",
-          "title": "POP MART",
-          "price": 36.99,
-          "currency": "USD",
-          "available": true,
+          "available": false,
           "sku": ""
         }
       ],
@@ -3045,7 +3045,7 @@
           "title": "POP MART",
           "price": 27.99,
           "currency": "USD",
-          "available": true,
+          "available": false,
           "sku": ""
         }
       ],
@@ -3122,7 +3122,7 @@
           "title": "POP MART",
           "price": 29.99,
           "currency": "USD",
-          "available": true,
+          "available": false,
           "sku": ""
         }
       ],
@@ -3145,7 +3145,7 @@
           "title": "POP MART",
           "price": 29.99,
           "currency": "USD",
-          "available": true,
+          "available": false,
           "sku": ""
         }
       ],
@@ -3191,7 +3191,7 @@
           "title": "POP MART",
           "price": 29.99,
           "currency": "USD",
-          "available": true,
+          "available": false,
           "sku": ""
         }
       ],
@@ -3214,7 +3214,7 @@
           "title": "POP MART",
           "price": 26.99,
           "currency": "USD",
-          "available": true,
+          "available": false,
           "sku": ""
         }
       ],
@@ -3599,7 +3599,7 @@
           "title": "POP MART",
           "price": 26.99,
           "currency": "USD",
-          "available": true,
+          "available": false,
           "sku": ""
         }
       ],
@@ -3622,7 +3622,7 @@
           "title": "POP MART",
           "price": 29.99,
           "currency": "USD",
-          "available": true,
+          "available": false,
           "sku": ""
         }
       ],
@@ -3645,7 +3645,7 @@
           "title": "POP MART",
           "price": 29.99,
           "currency": "USD",
-          "available": true,
+          "available": false,
           "sku": ""
         }
       ],
@@ -3668,7 +3668,7 @@
           "title": "POP MART",
           "price": 29.99,
           "currency": "USD",
-          "available": true,
+          "available": false,
           "sku": ""
         }
       ],
@@ -3722,7 +3722,7 @@
           "title": "POP MART",
           "price": 21.99,
           "currency": "USD",
-          "available": true,
+          "available": false,
           "sku": ""
         }
       ],
@@ -3776,7 +3776,7 @@
           "title": "POP MART",
           "price": 19.99,
           "currency": "USD",
-          "available": true,
+          "available": false,
           "sku": ""
         }
       ],
@@ -4121,7 +4121,7 @@
           "title": "POP MART",
           "price": 29.99,
           "currency": "USD",
-          "available": true,
+          "available": false,
           "sku": ""
         }
       ],
@@ -4144,7 +4144,7 @@
           "title": "POP MART",
           "price": 19.99,
           "currency": "USD",
-          "available": true,
+          "available": false,
           "sku": ""
         }
       ],
@@ -4167,7 +4167,7 @@
           "title": "POP MART",
           "price": 29.99,
           "currency": "USD",
-          "available": true,
+          "available": false,
           "sku": ""
         }
       ],
@@ -4221,7 +4221,7 @@
           "title": "POP MART",
           "price": 59.99,
           "currency": "USD",
-          "available": true,
+          "available": false,
           "sku": ""
         }
       ],
@@ -4306,7 +4306,7 @@
           "title": "POP MART",
           "price": 21.99,
           "currency": "USD",
-          "available": true,
+          "available": false,
           "sku": ""
         }
       ],
@@ -4383,7 +4383,7 @@
           "title": "POP MART",
           "price": 19.99,
           "currency": "USD",
-          "available": true,
+          "available": false,
           "sku": ""
         }
       ],
@@ -4437,7 +4437,7 @@
           "title": "POP MART",
           "price": 15.99,
           "currency": "USD",
-          "available": true,
+          "available": false,
           "sku": ""
         }
       ],
@@ -4491,7 +4491,7 @@
           "title": "POP MART",
           "price": 19.99,
           "currency": "USD",
-          "available": true,
+          "available": false,
           "sku": ""
         }
       ],
@@ -4545,7 +4545,7 @@
           "title": "POP MART",
           "price": 19.99,
           "currency": "USD",
-          "available": true,
+          "available": false,
           "sku": ""
         }
       ],
@@ -6375,7 +6375,7 @@
           "title": "POP MART",
           "price": 29.99,
           "currency": "USD",
-          "available": true,
+          "available": false,
           "sku": ""
         }
       ],
@@ -6398,7 +6398,7 @@
           "title": "POP MART",
           "price": 26.99,
           "currency": "USD",
-          "available": true,
+          "available": false,
           "sku": ""
         }
       ],
@@ -6506,7 +6506,7 @@
           "title": "POP MART",
           "price": 19.99,
           "currency": "USD",
-          "available": true,
+          "available": false,
           "sku": ""
         }
       ],
@@ -6706,7 +6706,7 @@
           "title": "POP MART",
           "price": 29.99,
           "currency": "USD",
-          "available": true,
+          "available": false,
           "sku": ""
         }
       ],
@@ -6814,7 +6814,7 @@
           "title": "POP MART",
           "price": 19.99,
           "currency": "USD",
-          "available": true,
+          "available": false,
           "sku": ""
         }
       ],
@@ -6868,7 +6868,7 @@
           "title": "POP MART",
           "price": 21.99,
           "currency": "USD",
-          "available": true,
+          "available": false,
           "sku": ""
         }
       ],
@@ -6993,7 +6993,7 @@
           "title": "POP MART",
           "price": 19.99,
           "currency": "USD",
-          "available": true,
+          "available": false,
           "sku": ""
         }
       ],
@@ -7047,7 +7047,7 @@
           "title": "POP MART",
           "price": 27.99,
           "currency": "USD",
-          "available": true,
+          "available": false,
           "sku": ""
         }
       ],
@@ -7101,7 +7101,7 @@
           "title": "POP MART",
           "price": 19.99,
           "currency": "USD",
-          "available": true,
+          "available": false,
           "sku": ""
         }
       ],
@@ -7201,7 +7201,7 @@
           "title": "POP MART",
           "price": 19.99,
           "currency": "USD",
-          "available": true,
+          "available": false,
           "sku": ""
         }
       ],
@@ -7278,7 +7278,7 @@
           "title": "POP MART",
           "price": 17.99,
           "currency": "USD",
-          "available": true,
+          "available": false,
           "sku": ""
         }
       ],
@@ -7355,7 +7355,7 @@
           "title": "POP MART",
           "price": 19.99,
           "currency": "USD",
-          "available": true,
+          "available": false,
           "sku": ""
         }
       ],
@@ -7378,7 +7378,7 @@
           "title": "POP MART",
           "price": 29.99,
           "currency": "USD",
-          "available": true,
+          "available": false,
           "sku": ""
         }
       ],
@@ -7401,7 +7401,7 @@
           "title": "POP MART",
           "price": 21.99,
           "currency": "USD",
-          "available": true,
+          "available": false,
           "sku": ""
         }
       ],
@@ -7424,7 +7424,7 @@
           "title": "POP MART",
           "price": 29.99,
           "currency": "USD",
-          "available": true,
+          "available": false,
           "sku": ""
         }
       ],
@@ -7478,7 +7478,7 @@
           "title": "POP MART",
           "price": 19.99,
           "currency": "USD",
-          "available": true,
+          "available": false,
           "sku": ""
         }
       ],
@@ -7586,7 +7586,7 @@
           "title": "POP MART",
           "price": 24.99,
           "currency": "USD",
-          "available": true,
+          "available": false,
           "sku": ""
         }
       ],
@@ -7686,7 +7686,7 @@
           "title": "POP MART",
           "price": 19.99,
           "currency": "USD",
-          "available": true,
+          "available": false,
           "sku": ""
         }
       ],
@@ -7740,7 +7740,7 @@
           "title": "POP MART",
           "price": 29.99,
           "currency": "USD",
-          "available": true,
+          "available": false,
           "sku": ""
         }
       ],
@@ -7794,7 +7794,7 @@
           "title": "POP MART",
           "price": 19.99,
           "currency": "USD",
-          "available": true,
+          "available": false,
           "sku": ""
         }
       ],
@@ -7848,7 +7848,7 @@
           "title": "POP MART",
           "price": 19.99,
           "currency": "USD",
-          "available": true,
+          "available": false,
           "sku": ""
         }
       ],
@@ -7925,7 +7925,7 @@
           "title": "POP MART",
           "price": 27.99,
           "currency": "USD",
-          "available": true,
+          "available": false,
           "sku": ""
         }
       ],
@@ -8002,7 +8002,7 @@
           "title": "POP MART",
           "price": 15.99,
           "currency": "USD",
-          "available": true,
+          "available": false,
           "sku": ""
         }
       ],
