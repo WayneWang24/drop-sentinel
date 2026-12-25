@@ -1,6 +1,6 @@
 {
   "platform": "popmart",
-  "timestamp": "2026-12-25T08:18:58.877520Z",
+  "timestamp": "2026-12-25T15:52:33.641610Z",
   "products": [
     {
       "id": "popmart_us_2064",
@@ -755,7 +755,7 @@
       "platform": "popmart",
       "title": "Hirono × Le Petit Prince Series Figures",
       "url": "https://www.popmart.com/us/products/1604/Hirono-×-Le-Petit-Prince-Series-Figures",
-      "image_url": "https://prod-global-biz.popmart.com/globalAdmin/1796702837178_675430d3bc41aad032eed404a78cefec.jpg",
+      "image_url": "https://prod-global-biz.popmart.com/globalAdmin/1798191509483_0fa83dcb7e2badabd79b9c4784ee4496.jpg",
       "variants": [
         {
           "id": "2617",
@@ -2868,7 +2868,7 @@
           "title": "POP MART",
           "price": 19.99,
           "currency": "USD",
-          "available": true,
+          "available": false,
           "sku": ""
         }
       ],
@@ -6931,7 +6931,7 @@
           "title": "POP MART",
           "price": 49.99,
           "currency": "USD",
-          "available": true,
+          "available": false,
           "sku": ""
         },
         {
