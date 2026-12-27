@@ -1,6 +1,6 @@
 {
   "platform": "popmart",
-  "timestamp": "2026-12-27T07:48:13.381526Z",
+  "timestamp": "2026-12-27T14:56:42.119958Z",
   "products": [
     {
       "id": "popmart_us_2064",
@@ -1515,7 +1515,7 @@
       "platform": "popmart",
       "title": "Hirono × Harry Potter Series Figures",
       "url": "https://www.popmart.com/us/products/9119/Hirono-×-Harry-Potter-Series-Figures",
-      "image_url": "https://prod-global-biz.popmart.com/globalAdmin/1790325842630_d583f5335334ad04635418a1f720acb4.jpg",
+      "image_url": "https://prod-global-biz.popmart.com/globalAdmin/1798377083926_0d0ebebacfc32084edd99b7dc9f77a4c.jpg",
       "variants": [
         {
           "id": "12166",
@@ -1699,7 +1699,7 @@
       "platform": "popmart",
       "title": "The Powerpuff Girls × DC Series Plush Pendant",
       "url": "https://www.popmart.com/us/products/9670/The-Powerpuff-Girls-×-DC-Series-Plush-Pendant",
-      "image_url": "https://prod-global-biz.popmart.com/globalAdmin/1793955033027_575c6c07bc5c34d14213a737b1bcbf59.jpg",
+      "image_url": "https://prod-global-biz.popmart.com/globalAdmin/1798375053229_bb3ea677a3b41be0218393846af9cfac.jpg",
       "variants": [
         {
           "id": "12872",
@@ -2668,7 +2668,7 @@
       "platform": "popmart",
       "title": "Nyota Like a Cat Series Figures",
       "url": "https://www.popmart.com/us/products/10108/Nyota-Like-a-Cat-Series-Figures",
-      "image_url": "https://prod-global-biz.popmart.com/globalAdmin/1798169222135_442e7bf3c6918e39c9c260c67613e84d.jpg",
+      "image_url": "https://prod-global-biz.popmart.com/globalAdmin/1798375572005_e8d2ec0d4d611bd524df1f4084dbf5af.jpg",
       "variants": [
         {
           "id": "13498",
@@ -2699,7 +2699,7 @@
       "platform": "popmart",
       "title": "Nyota Like a Cat Series Figures",
       "url": "https://www.popmart.com/us/products/10333/Nyota-Like-a-Cat-Series-Figures",
-      "image_url": "https://prod-global-biz.popmart.com/globalAdmin/1798169222135_442e7bf3c6918e39c9c260c67613e84d.jpg",
+      "image_url": "https://prod-global-biz.popmart.com/globalAdmin/1798375572005_e8d2ec0d4d611bd524df1f4084dbf5af.jpg",
       "variants": [
         {
           "id": "13755",
@@ -6391,7 +6391,7 @@
       "platform": "popmart",
       "title": "The Powerpuff Girls × DC Series Plush Pendant",
       "url": "https://www.popmart.com/us/products/9729/The-Powerpuff-Girls-×-DC-Series-Plush-Pendant",
-      "image_url": "https://prod-global-biz.popmart.com/globalAdmin/1793955033027_575c6c07bc5c34d14213a737b1bcbf59.jpg",
+      "image_url": "https://prod-global-biz.popmart.com/globalAdmin/1798375053229_bb3ea677a3b41be0218393846af9cfac.jpg",
       "variants": [
         {
           "id": "13008",
@@ -7817,7 +7817,7 @@
           "title": "POP MART",
           "price": 19.99,
           "currency": "USD",
-          "available": false,
+          "available": true,
           "sku": ""
         },
         {
