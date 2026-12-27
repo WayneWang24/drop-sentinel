@@ -1,6 +1,6 @@
 {
   "platform": "popmart",
-  "timestamp": "2026-12-27T14:56:42.119958Z",
+  "timestamp": "2026-12-27T19:21:25.051029Z",
   "products": [
     {
       "id": "popmart_us_2064",
@@ -755,7 +755,7 @@
       "platform": "popmart",
       "title": "Hirono × Le Petit Prince Series Figures",
       "url": "https://www.popmart.com/us/products/1604/Hirono-×-Le-Petit-Prince-Series-Figures",
-      "image_url": "https://prod-global-biz.popmart.com/globalAdmin/1798191509483_0fa83dcb7e2badabd79b9c4784ee4496.jpg",
+      "image_url": "https://prod-global-biz.popmart.com/globalAdmin/1798191536251_bb12debfcb4cf2f00deb82f94b723057.jpg",
       "variants": [
         {
           "id": "2617",
@@ -1607,7 +1607,7 @@
       "platform": "popmart",
       "title": "Hirono After Dark Series Plush Doll Pendant",
       "url": "https://www.popmart.com/us/products/8754/Hirono-After-Dark-Series-Plush-Doll-Pendant",
-      "image_url": "https://prod-global-biz.popmart.com/globalAdmin/1796382200168_feae5ae91e7a315dd9bfc9520d6c197a.jpg",
+      "image_url": "https://prod-global-biz.popmart.com/globalAdmin/1798392828091_fbfd60701d17ed8fb56860c581092e4c.jpg",
       "variants": [
         {
           "id": "11721",
@@ -1829,7 +1829,7 @@
           "title": "POP MART",
           "price": 29.99,
           "currency": "USD",
-          "available": true,
+          "available": false,
           "sku": ""
         },
         {
