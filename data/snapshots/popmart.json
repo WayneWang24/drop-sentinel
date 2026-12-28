@@ -1,6 +1,6 @@
 {
   "platform": "popmart",
-  "timestamp": "2026-12-27T23:02:51.912274Z",
+  "timestamp": "2026-12-28T02:49:35.401461Z",
   "products": [
     {
       "id": "popmart_us_2064",
@@ -1227,7 +1227,7 @@
           "title": "DUCKOO",
           "price": 19.99,
           "currency": "USD",
-          "available": false,
+          "available": true,
           "sku": ""
         },
         {
@@ -2084,7 +2084,7 @@
           "title": "Overwatch",
           "price": 209.9,
           "currency": "USD",
-          "available": true,
+          "available": false,
           "sku": ""
         }
       ],
@@ -3691,7 +3691,7 @@
           "title": "POP MART",
           "price": 21.99,
           "currency": "USD",
-          "available": false,
+          "available": true,
           "sku": ""
         },
         {
