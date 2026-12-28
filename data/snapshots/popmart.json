@@ -1,6 +1,6 @@
 {
   "platform": "popmart",
-  "timestamp": "2026-12-28T02:49:35.401461Z",
+  "timestamp": "2026-12-28T10:35:37.612649Z",
   "products": [
     {
       "id": "popmart_us_2064",
@@ -3891,7 +3891,7 @@
           "title": "POP MART",
           "price": 0.0,
           "currency": "USD",
-          "available": false,
+          "available": true,
           "sku": ""
         }
       ],
