@@ -1,6 +1,6 @@
 {
   "platform": "popmart",
-  "timestamp": "2026-12-30T07:15:50.417982Z",
+  "timestamp": "2026-12-30T15:22:22.042756Z",
   "products": [
     {
       "id": "popmart_us_2064",
@@ -5958,29 +5958,6 @@
           "id": "12886",
           "title": "POP MART",
           "price": 149.99,
-          "currency": "USD",
-          "available": false,
-          "sku": ""
-        }
-      ],
-      "tags": [
-        "new",
-        "pop_mart"
-      ],
-      "created_at": null,
-      "updated_at": null
-    },
-    {
-      "id": "popmart_us_9678",
-      "platform": "popmart",
-      "title": "HIRONO × CLOT-BASEBALL CAP",
-      "url": "https://www.popmart.com/us/products/9678/HIRONO-×-CLOT-BASEBALL-CAP",
-      "image_url": "https://prod-global-biz.popmart.com/globalAdmin/1794558057527_60e9348bba2e858a81d0f630f7c0b3fe.jpg",
-      "variants": [
-        {
-          "id": "12885",
-          "title": "POP MART",
-          "price": 81.99,
           "currency": "USD",
           "available": false,
           "sku": ""
