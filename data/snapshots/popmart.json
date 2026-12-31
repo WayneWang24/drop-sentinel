@@ -1,6 +1,6 @@
 {
   "platform": "popmart",
-  "timestamp": "2026-12-30T21:30:30.963956Z",
+  "timestamp": "2026-12-31T01:51:26.204902Z",
   "products": [
     {
       "id": "popmart_us_2064",
@@ -792,7 +792,7 @@
           "title": "Teletubbies ",
           "price": 20.99,
           "currency": "USD",
-          "available": true,
+          "available": false,
           "sku": ""
         },
         {
