@@ -1,6 +1,6 @@
 {
   "platform": "popmart",
-  "timestamp": "2027-01-01T02:58:28.396398Z",
+  "timestamp": "2027-01-01T10:41:25.888061Z",
   "products": [
     {
       "id": "popmart_us_2064",
@@ -972,7 +972,7 @@
           "title": "THE MONSTERS",
           "price": 26.99,
           "currency": "USD",
-          "available": false,
+          "available": true,
           "sku": ""
         },
         {
@@ -1166,7 +1166,7 @@
           "title": "POP MART",
           "price": 29.99,
           "currency": "USD",
-          "available": false,
+          "available": true,
           "sku": ""
         },
         {
@@ -1174,7 +1174,7 @@
           "title": "POP MART",
           "price": 269.91,
           "currency": "USD",
-          "available": false,
+          "available": true,
           "sku": ""
         }
       ],
@@ -1227,7 +1227,7 @@
           "title": "POP MART",
           "price": 19.99,
           "currency": "USD",
-          "available": false,
+          "available": true,
           "sku": ""
         },
         {
@@ -1235,7 +1235,7 @@
           "title": "POP MART",
           "price": 239.88,
           "currency": "USD",
-          "available": false,
+          "available": true,
           "sku": ""
         }
       ],
@@ -1470,7 +1470,7 @@
           "title": "POP MART",
           "price": 27.99,
           "currency": "USD",
-          "available": false,
+          "available": true,
           "sku": ""
         }
       ],
@@ -2664,6 +2664,52 @@
       "updated_at": null
     },
     {
+      "id": "popmart_us_10445",
+      "platform": "popmart",
+      "title": "$79+ GWP - Toy storage bag - POPNOW ONLY",
+      "url": "https://www.popmart.com/us/products/10445/$79+-GWP---Toy-storage-bag---POPNOW-ONLY",
+      "image_url": "https://prod-global-biz.popmart.com/globalAdmin/1798703467145_f946e37027cf5d4ed34a408761e307ff.jpg",
+      "variants": [
+        {
+          "id": "13891",
+          "title": "POP MART",
+          "price": 0.0,
+          "currency": "USD",
+          "available": false,
+          "sku": ""
+        }
+      ],
+      "tags": [
+        "new",
+        "pop_mart"
+      ],
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": "popmart_us_10446",
+      "platform": "popmart",
+      "title": "$79+ GWP - Toy storage bag - POPNOW ONLY",
+      "url": "https://www.popmart.com/us/products/10446/$79+-GWP---Toy-storage-bag---POPNOW-ONLY",
+      "image_url": "https://prod-global-biz.popmart.com/globalAdmin/1798703467145_f946e37027cf5d4ed34a408761e307ff.jpg",
+      "variants": [
+        {
+          "id": "13892",
+          "title": "POP MART",
+          "price": 0.0,
+          "currency": "USD",
+          "available": true,
+          "sku": ""
+        }
+      ],
+      "tags": [
+        "new",
+        "pop_mart"
+      ],
+      "created_at": null,
+      "updated_at": null
+    },
+    {
       "id": "popmart_us_10115",
       "platform": "popmart",
       "title": "Twinkle Twinkle Shining Life Series - Plush Pendant Blind Box",
@@ -2960,7 +3006,7 @@
           "title": "POP MART",
           "price": 19.99,
           "currency": "USD",
-          "available": false,
+          "available": true,
           "sku": ""
         },
         {
@@ -2968,7 +3014,7 @@
           "title": "POP MART",
           "price": 119.94,
           "currency": "USD",
-          "available": false,
+          "available": true,
           "sku": ""
         }
       ],
@@ -3060,7 +3106,7 @@
           "title": "POP MART",
           "price": 21.99,
           "currency": "USD",
-          "available": false,
+          "available": true,
           "sku": ""
         },
         {
@@ -3068,7 +3114,7 @@
           "title": "POP MART",
           "price": 87.96,
           "currency": "USD",
-          "available": false,
+          "available": true,
           "sku": ""
         }
       ],
@@ -3237,7 +3283,7 @@
           "title": "POP MART",
           "price": 26.99,
           "currency": "USD",
-          "available": false,
+          "available": true,
           "sku": ""
         },
         {
@@ -3245,7 +3291,7 @@
           "title": "POP MART",
           "price": 161.94,
           "currency": "USD",
-          "available": false,
+          "available": true,
           "sku": ""
         }
       ],
@@ -6360,7 +6406,7 @@
           "title": "POP MART",
           "price": 4.99,
           "currency": "USD",
-          "available": false,
+          "available": true,
           "sku": ""
         },
         {
@@ -6514,7 +6560,7 @@
           "title": "POP MART",
           "price": 21.99,
           "currency": "USD",
-          "available": false,
+          "available": true,
           "sku": ""
         },
         {
